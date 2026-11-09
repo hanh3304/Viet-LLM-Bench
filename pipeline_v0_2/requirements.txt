@@ -1,0 +1,6 @@
+openai>=1.50,<3
+anthropic>=0.60,<1
+gspread>=6.0,<7
+google-auth>=2.0,<3
+numpy>=1.25,<3
+scikit-learn>=1.3,<2
