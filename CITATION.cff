@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific archived dataset after a Zenodo DOI is assigned."
+type: dataset
+title: "Viet-LLM-Bench: Vietnamese Task-Specific Evaluation of DeepSeek and Qwen"
+authors:
+  - family-names: Lai
+    given-names: Hai Anh
+version: 0.1.0
+abstract: >-
+  An exploratory Vietnamese-language benchmark comprising 150 prompts,
+  600 model outputs from DeepSeek and Qwen across two runs,
+  human/Claude annotations, and 40 matched judge-reliability examples.
+keywords:
+  - Vietnamese NLP
+  - large language models
+  - multilingual evaluation
+  - error analysis
+  - LLM-as-a-Judge
+  - DeepSeek
+  - Qwen
