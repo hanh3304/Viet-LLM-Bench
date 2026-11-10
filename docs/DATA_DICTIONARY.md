@@ -1,30 +1,52 @@
-# Data dictionary and annotation codebook
+# Data dictionary
 
-## Dataset keys and sizes
+## Identifiers and experiment design
 
-A prompt is identified by `prompt_id`. Each response is identified by `(prompt_id, model, run)`. There are 150 prompts, 600 responses, 300 Run 1 human judgments, 300 Run 2 Claude judgments and 40 matched human–Claude responses.
+- `prompt_id`: stable unique prompt identifier, e.g. `LAN_001`.
+- `model`: `Qwen` or `DeepSeek`; `model_version` stores the vendor/provider identifier recorded in the source workbook.
+- `run`: 1 or 2. The original runs were annotated by **different raters**, so do not treat their means as directly comparable repeated measures.
+- `task`: original category name (`Language_Data`, `Translation_Data`, `Language_AI`).
+- Primary response key: `(prompt_id, model, run)`.
+- `sample_id`/`key`: opaque held-out response key derived from task, prompt ID and model; use it to join human annotations back to Run 2. CRC32 is not a privacy guarantee.
 
-Models: `DeepSeek` and `Qwen`. Stored model IDs include `deepseek-chat` and `qwen-plus-character`, which do not independently verify underlying vendor snapshots.
+## Files and expected rows
 
-Task labels: `Language_Data` (idioms, proverbs, culture, pragmatics), `Translation_Data` (general/domain translation), `Language_AI` (instruction-driven operations and generation).
+| File | Rows | Main columns |
+| --- | ---: | --- |
+| `prompts.csv` | 150 | `prompt_id,task,subcategory,difficulty,linguistic_feature,prompt_text,reference_answer,evaluation_criteria,target_metric,input_language,output_language,expected_output_type,secondary_metric,program_alignment` |
+| `model_outputs.csv` | 600 | `prompt_id,task,model,model_version,run,response,timestamp` |
+| `run1_human_annotations.csv` | 300 | Response identifiers, full answer/reference, `correctness_0_2,naturalness_1_3,instruction_compliance_0_1,error_type,error_severity_0_2,error_note,evidence_span` |
+| `run2_claude_annotations.csv` | 300 | Corresponding `gpt_` metric fields, `judge_model,is_held_out,human_re_*` |
+| `heldout_human_blind.csv` | 40 | `key,task,prompt_text,reference_answer,evaluation_criteria,response,human_re_correctness,human_re_naturalness,human_re_compliance,human_re_error_type,human_re_notes` |
+| `heldout_matched.csv` | 40 | Blind key, model/prompt identity, responses, human/Claude labels, binary agreement indicators |
+| `review_flags.csv` | 63 | `source,identifier,prompt_id,model,run,issue,score,error_type,action,status` |
+| `cleaning_events.csv` | 1,897 | Source sheet, Excel row number, column, before/after values, reason |
 
-## Files
+## Score scales
 
-- `prompts.csv`: prompt_id, task, subcategory, difficulty, linguistic_feature, prompt_text, reference_answer, evaluation_criteria, target_metric, secondary_metric, input_language, output_language, expected_output_type.
-- `model_outputs.csv`: prompt_id, task, model, model_version, run, response, timestamp; historical Excel-serial timestamps require verification.
-- `run1_human_annotations.csv`: per-case human correctness_0_2, naturalness_1_3, instruction_compliance_0_1, error_severity_0_2, error_type, supporting notes.
-- `run2_claude_annotations.csv`: corresponding Claude labels prefixed `gpt_`, plus `judge_model`, held-out flags and some human reannotation fields. **The `gpt_` prefix is historical and does not identify the actual judge as GPT.**
-- `heldout_matched.csv`: 40 side-by-side human and Claude labels for correctness, naturalness, compliance and error type.
-- `review_flags.csv`: two `No_Error` examples with correctness below 2; labels were flagged, not silently rewritten.
+| Dimension | Allowed values | Meaning |
+| --- | --- | --- |
+| correctness | 0, 1, 2 | Incorrect; partly correct; correct |
+| naturalness | 1, 2, 3 | Unnatural; acceptable; natural |
+| instruction compliance | 0, 1 | Non-compliant; compliant |
+| error severity | 0, 1, 2 | No error; minor; major |
+| primary error type | See labels below | One category per response, *not* multilabel |
 
-## Scales
+Error type labels: `No_Error`, `Semantic_Error`, `Lexical_Error`, `Translation_Error`, `Cultural_Error`, `Pragmatic_Error`, `Register_Error`, `Terminology_Error`, `Instruction_Error`, `Hallucination`. The primary error categories were not necessarily equally used by human and Claude annotators. See `docs/DATA_QUALITY_REPORT.md` for annotation warnings.
 
-- Correctness: 0 incorrect, 1 partly correct, 2 correct.
-- Naturalness: 1 unnatural, 2 acceptable, 3 natural.
-- Instruction compliance: 0 violates a mandatory instruction, 1 complies.
-- Error severity: 0 none, 1 minor, 2 major.
-- Primary error type: `No_Error`, `Semantic_Error`, `Lexical_Error`, `Translation_Error`, `Cultural_Error`, `Pragmatic_Error`, `Register_Error`, `Instruction_Error`, `Terminology_Error`, `Hallucination`.
+**Naming caveat:** Historical column prefixes `gpt_` are retained so scripts and statistical results still work. The recorded Run 2 judge is **Claude** (`claude-sonnet-5-5`), not GPT. Renaming columns must be done as a separately versioned schema migration.
 
-A response can be fluent but incorrect, or correct in content while disobeying instructions. The taxonomy allows only one **primary** error per response, even if multiple errors may exist. Examples returned unchanged when translation is explicitly required are generally classified as instruction failures under this rubric, barring contextual exceptions.
+## Field semantics and provenance
 
-Agreement of two raters is not proof of the factual correctness of either rater.
+- `response`: exact stored model text, **not** edited to fix spelling, false information or truncation.
+- `reference_answer`: researcher-specified reference; it is an evaluation aid, not necessarily a unique acceptable answer.
+- `evaluation_criteria`/`target_metric`/`secondary_metric`: intended per-prompt evaluation conditions.
+- `difficulty`, `linguistic_feature`, `program_alignment`: prompt design metadata, not independently measured difficulty or peer-reviewed categories.
+- `timestamp`: original Excel serial date/time from the workbook. The timezone is unverified; the string is intentionally preserved rather than converted into a false UTC timestamp.
+- `is_held_out`: whether a Run 2 item belongs to the 40-row human validation subset (1=yes, 0=no).
+- `human_re_*`: independently supplied human re-annotation; populated for 40 matched Run 2 examples, missing for 260 others.
+- Empty notes: not necessarily no errors; empty notes may reflect unavailable/free-text annotation.
+
+## Missing values and data safety
+
+Source workbook placeholders `1663` in documented optional fields were normalized to empty CSV cells. No metric scores were imputed. CSVs are UTF-8 and contain embedded newlines within quoted responses. Preserve them with a standards-compliant CSV reader; do not split records by newline manually. Some raw text may be interpreted as a formula by spreadsheet applications if imported without treating text columns as text. No user-facing record is licensed for public reuse until the author approves redistribution terms.

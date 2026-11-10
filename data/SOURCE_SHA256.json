@@ -1,0 +1,9 @@
+{
+  "authoritative_input": "data(2).xlsx",
+  "raw_source_sha256": {
+    "data(1).xlsx": "d05ce105a3a3316d41a1c4503a16a621d510e4d954f220f29be614d2ea5d5b8f",
+    "data(2).xlsx": "6e7c34a9e4c85fed8bc5f752673b7cd60d05d7d20c1a82d83a31009d7af99c4e"
+  },
+  "raw_original_included_in_repo": false,
+  "explanation": "Raw workbooks retained by research author; derived CSVs preserve prompt/response content and annotation scores."
+}

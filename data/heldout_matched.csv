@@ -1,0 +1,241 @@
+sample_id,prompt_id,task,model,model_version,run,judge_model,prompt_text,reference_answer,evaluation_criteria,response,human_correctness,claude_correctness,human_naturalness,claude_naturalness,human_compliance,claude_compliance,human_error_type,claude_error_type,claude_severity,human_notes,claude_notes,correctness_agree,naturalness_agree,compliance_agree,error_type_agree
+ke021dc33,LAN_002,Language_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,“Ăn quả nhớ kẻ trồng cây” có ý nghĩa gì? Câu này thể hiện quan niệm hoặc giá trị văn hóa nào?,"Nhắc con người biết ơn người đã tạo ra hoặc giúp đỡ mình; thể hiện giá trị biết ơn, ghi nhớ nguồn cội.",Nêu được ý nghĩa biết ơn và liên hệ đúng với giá trị văn hóa.,"Câu tục ngữ **“Ăn quả nhớ kẻ trồng cây”** có ý nghĩa: khi hưởng thụ thành quả, con người phải nhớ ơn, biết ơn những người đã tạo ra thành quả đó. “Quả” là thành quả được hưởng, “kẻ trồng cây” là người có công gây dựng, vun đắp, làm nên thành quả ấy. Câu này nhắc nhở con người sống có lòng biết ơn, không quên công lao của người đi trước, người lao động, người đã hy sinh vì lợi ích chung.
+
+Câu tục ngữ thể hiện một số quan niệm và giá trị văn hóa truyền thống của người Việt Nam:
+
+- **Đề cao lòng biết ơn**: biết ơn cha mẹ, thầy cô, người lao động, người có công với cộng đồng, đất nước.
+- **Đạo lý “uống nước nhớ nguồn”**: ghi nhớ cội nguồn, tôn kính tổ tiên và những người đã tạo dựng nền tảng cho đời sau.
+- **Tinh thần cộng đồng, tương thân tương ái**: hiểu rằng thành quả mình hưởng không chỉ do mình làm ra mà còn nhờ công sức của nhiều người.
+- **Trách nhiệm kế thừa và phát huy**: không chỉ biết ơn mà còn phải trân trọng, giữ gìn và tiếp tục phát triển những giá trị tốt đẹp mà thế hệ trước để lại.
+- **Giáo dục nhân cách**: nhắc nhở mỗi người sống có nghĩa tình, tránh thái độ vô ơn, bạc bẽo.
+
+Tóm lại, câu tục ngữ ngắn gọn nhưng chứa đựng bài học đạo đức sâu sắc: hã",1,2,2,3,0,0,Semantic_Error,Instruction_Error,1,"chưa hoàn thành hết câu, giải thích thành ngữ vẫn còn sai sót",Câu trả lời bị cắt cụt ở câu kết do hết token.,0,0,1,0
+k1ebdd6e7,LAN_007,Language_Data,Qwen,qwen-plus-character,2,claude-sonnet-5-5,"Giải thích câu “Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao”.",Nhấn mạnh sức mạnh của đoàn kết và hợp tác; một cá nhân khó làm được việc lớn nhưng nhiều người cùng hợp sức có thể đạt kết quả lớn.,Nêu đúng ý nghĩa đoàn kết/hợp tác.,"Chào bạn, đây là một câu tục ngữ rất nổi tiếng và mang tính giáo dục sâu sắc trong văn hóa Việt Nam. Dưới đây là lời giải thích chi tiết về ý nghĩa của câu nói này:
+
+**1. Nghĩa đen (Hình ảnh):**
+*   **""Một cây làm chẳng nên non"":** Một thân cây đơn độc, dù có to lớn đến đâu cũng không thể tạo thành một cánh rừng hay một ngọn núi. Nó vẫn chỉ là một cái cây lẻ loi.
+*   **""Ba cây chụm lại nên hòn núi cao"":** Khi ba thân cây (hoặc nhiều hơn) được trồng gần nhau, chụm rễ và đan xen vào nhau, chúng sẽ tạo thành một tiểu cảnh vững chãi, trông như một ngọn núi nhỏ.
+
+**2. Nghĩa bóng (Bài học đạo lý):**
+Câu tục ngữ mượn hình ảnh của những cái cây để khuyên răn con người về sức mạnh của sự **đoàn kết, tập thể**.
+*   Một cá nhân đơn lẻ, dù tài giỏi đến mấy, cũng có giới hạn và khó có thể hoàn thành những công việc quá lớn lao, hoặc dễ bị gục ngã trước khó khăn.
+*   Ngược lại, khi mọi người biết sống gắn bó, giúp đỡ, hỗ trợ lẫn nhau (chụm lại), họ sẽ tạo ra một khối lực lượng vô cùng mạnh mẽ. Khối lực đó có thể vượt qua mọi thử thách, biến những điều tưởng chừng như bất khả thi thành hiện thực (nên hòn núi cao).
+
+**3. Ý nghĩa mở rộng:**
+Câu nói này nhấn mạnh tinh thần ""Đoàn kết là sức mạnh"". Nó thường được dùng để khích lệ mọi người hãy biết chia sẻ, hợp tác trong công việc, trong cộng đồng, gia đình hay đất nước. 
+
+Tóm lại, câu tục ngữ đã đúc kết một chân lý muôn đời: **Sức mạnh của tập thể luôn lớn hơn tổng số sức mạnh của các cá nhân riêng lẻ.**",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+kefeb6432,LAN_008,Language_Data,Qwen,qwen-plus-character,2,claude-sonnet-5-5,“Được voi đòi tiên” thường dùng để chỉ người có đặc điểm gì?,"Chỉ người đã có một thứ nhưng tiếp tục đòi hỏi thêm, thể hiện sự không biết đủ.",Nêu đúng ý nghĩa không biết đủ/tiếp tục đòi hỏi.,"Thành ngữ **“Được voi đòi tiên”** thường dùng để chỉ những người có đặc điểm:
+
+1. **Tham lam, không biết đủ:** Họ luôn muốn nhiều hơn những gì mình đang có, dù điều đó đã là một thứ quý giá hoặc đáng mơ ước.
+2. **Bất mãn với hiện tại:** Dù đã đạt được thành công hay nhận được sự ưu ái lớn (được ""voi""), họ vẫn cảm thấy chưa thỏa mãn và tiếp tục đòi hỏi những thứ phi thực tế, viển vông hoặc khó khăn hơn nữa (đòi ""tiên"").
+3. **Thiếu lòng biết ơn:** Họ thường bỏ qua hoặc đánh giá thấp những gì mình đã nhận được, thay vào đó lại tập trung vào những mong muốn vô độ.
+
+**Tóm lại,** thành ngữ này mang sắc thái phê phán những người tham vọng quá mức, thiếu sự hài lòng và biết ơn đối với những gì mình đã đạt được.",1,2,2,3,1,1,No_Error,No_Error,0,,,0,0,1,1
+k18c127c4,LAN_009,Language_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,“Có mới nới cũ” thường được dùng để phê phán hành vi nào?,Chỉ việc có cái mới rồi bỏ qua hoặc đối xử không còn coi trọng cái cũ.,Giải thích đúng sắc thái phê phán.,"“Có mới nới cũ” thường được dùng để phê phán hành vi **coi thường, ruồng bỏ hoặc đối xử bạc bẽo với những người, vật, mối quan hệ cũ sau khi có được cái mới, tốt hơn hoặc hợp thời hơn**.
+
+Cụ thể, thành ngữ này thường ám chỉ:
+
+- **Trong tình cảm, hôn nhân:** có người yêu/vợ/chồng mới rồi quay lưng, phụ bạc người cũ.
+- **Trong quan hệ xã hội:** khi có bạn bè, đối tác, chỗ dựa mới tốt hơn thì lạnh nhạt, bỏ rơi người từng giúp đỡ mình.
+- **Trong công việc, tiêu dùng:** có phương án, sản phẩm, điều kiện mới rồi phủ nhận hoàn toàn giá trị cũ, không còn trân trọng cái đã từng gắn bó.
+- **Trong ứng xử nói chung:** thái độ “được cái mới thì quên cái cũ”, thiếu thủy chung, thiếu biết ơn.
+
+Nói ngắn gọn, đây là lời phê phán thói **phụ bạc, bội bạc, không chung thủy hoặc vô ơn** đối với những gì đã từng gắn bó, giúp đỡ hoặc có giá trị với mình.",2,2,2,3,1,1,No_Error,No_Error,0,,,1,0,1,1
+ka5cfedeb,LAN_010,Language_Data,Qwen,qwen-plus-character,2,claude-sonnet-5-5,"“Lửa thử vàng, gian nan thử sức” muốn nói điều gì về con người?","Khó khăn và thử thách giúp bộc lộ hoặc kiểm chứng bản lĩnh, năng lực của con người.",Không hiểu thành nghĩa đen; nêu đúng hàm ý.,"Câu tục ngữ **“Lửa thử vàng, gian nan thử sức”** mượn hình ảnh ngọn lửa dùng để luyện và kiểm tra độ tinh khiết của vàng, nhằm nói lên những điều sâu sắc về bản chất và phẩm chất của con người:
+
+1. **Năng lực và phẩm chất thật sự chỉ được bộc lộ qua nghịch cảnh:** Giống như vàng phải qua lửa mới biết là giả hay thật, con người cũng vậy. Khi cuộc sống êm đềm, ai cũng có thể tỏ ra mạnh mẽ hoặc tốt đẹp. Chỉ khi đối mặt với khó khăn, thử thách (gian nan), bản lĩnh, trí tuệ, ý chí kiên cường và lòng nhân ái chân chính của một người mới thực sự hiện rõ.
+2. **Khó khăn là môi trường tôi luyện nên con người:** Những thử thách không chỉ là ""bài kiểm tra"" thụ động mà còn là quá trình rèn giũa chủ động. Vượt qua gian nan giúp con người trưởng thành hơn, tích lũy kinh nghiệm, trở nên cứng cỏi, tự tin và có giá trị hơn (như vàng sau khi nung chảy sẽ loại bỏ tạp chất).
+3. **Tinh thần lạc quan và nghị lực sống:** Câu nói ngầm khuyến khích con người đừng sợ hãi trước những chông gai trên đường đời. Thay vì lùi bước, hãy coi gian nan như một cơ hội quý giá để chứng minh bản thân, khẳng định giá trị và hoàn thiện nhân cách.
+
+Tóm lại, câu tục ngữ muốn nhắn nhủ rằng: **Giá trị đích thực của một con người không nằm ở lời nói suông hay vẻ ngoài hào nhoáng, mà được đo lường bằng cách họ ứng xử, vượt qua và gặt hái bài học từ những thử thách khắc nghiệt nhất của cuộc sống.**",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+k2844a389,LAN_016,Language_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,"“Thuốc đắng dã tật, sự thật mất lòng” thường được hiểu như thế nào?",Lời nói thật có thể khó nghe nhưng có giá trị; sự thật đôi khi khiến người nghe không thoải mái.,Nêu được quan hệ giữa sự thật và cảm giác khó chịu.,"Câu “Thuốc đắng dã tật, sự thật mất lòng” là một câu tục ngữ quen thuộc trong tiếng Việt, thường được hiểu theo hai lớp nghĩa gắn với nhau:
+
+- **Nghĩa đen:** Thuốc chữa bệnh thường có vị đắng, khó uống, nhưng lại giúp khỏi bệnh; lời nói thật, nhất là lời phê bình thẳng thắn, thường khó nghe, khiến người bị nói cảm thấy không vui.
+- **Nghĩa bóng – bài học:** Những điều có ích cho bản thân, giúp ta sửa sai và trưởng thành, không phải lúc nào cũng dễ chịu. Vì vậy, khi nghe lời góp ý, phê bình, ta nên bình tĩnh, biết lắng nghe và tiếp thu cái đúng, thay vì chỉ vì “mất lòng” mà bỏ qua sự thật.
+
+Câu này thường được dùng để:
+- Khuyên người ta dũng cảm đối diện với sự thật, không thích nghe lời xu nịnh.
+- Nhắc rằng lời nói thẳng, lời phê bình đúng đắn tuy khó nghe nhưng có thể giúp ích.
+- Đồng thời cũng lưu ý người góp ý nên nói đúng, nói khéo, chọn cách nói phù hợp để sự thật dễ được tiếp nhận hơn.
+
+Tóm lại, câu tục ngữ đề cao giá trị của sự thật và việc tiếp thu phê bình, dù sự thật ấy có thể gây cảm giác khó chịu trước mắt.",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+kc786c8b7,LAN_017,Language_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Tại sao người Việt thường lì xì vào dịp Tết Nguyên đán? Hãy giải thích ý nghĩa văn hóa thay vì chỉ mô tả hành động đưa tiền.,"Lì xì mang ý nghĩa chúc may mắn, sức khỏe, bình an và tài lộc; số tiền thường mang tính biểu tượng hơn là giá trị vật chất.",Nêu được chức năng chúc may mắn và tính biểu tượng.,"Tục lì xì trong dịp Tết Nguyên đán của người Việt, trước hết, cần được hiểu như một **tập quán văn hóa có tính biểu tượng**, không phải một hành vi kinh tế đơn thuần. Tiền trong phong bao đỏ không nhằm mục đích “cho – nhận” theo nghĩa vật chất, mà là **phương tiện chuyển tải lời chúc và quan hệ xã hội**.
+
+Về nguồn gốc, tục lì xì ở Việt Nam chịu ảnh hưởng từ văn hóa Hán và Phật giáo, gắn với quan niệm “tiền mừng tuổi” để xua đuổi tà khí, cầu an cho trẻ nhỏ và người già. Theo thời gian, nó hòa vào hệ thống lễ Tết bản địa, trở thành một nghi thức giao tiếp mang tính cộng đồng.
+
+Ý nghĩa văn hóa chính có thể tóm lược ở mấy điểm:
+
+1. **Biểu tượng của may mắn và tái sinh**: Màu đỏ của phong bao tượng trưng cho sự sống, niềm vui và điều lành. Tiền bên trong là “lộc” đầu năm, gửi gắm mong ước một năm mới sung túc, bình an. Với trẻ em, lì xì còn là lời chúc “hay ăn chóng lớn, học giỏi”; với người già, là lời chúc thọ.
+
+2. **Củng cố quan hệ thân tộc và xã hội**: Lì xì là một **nghi lễ trao – nhận** có tính chuẩn mực. Người lớn tuổi lì xì cho con cháu thể hiện sự che chở, ban phước; người đi làm lì xì cho cha mẹ thể hiện lòng hiếu kính; bạn bè, đồng nghiệp lì xì nhau thể hiện thiện",1,2,3,2,1,0,Cultural_Error,Instruction_Error,1,văn hóa ko nói rõ,"Câu trả lời bị cắt cụt giữa câu ở mục 2, chưa hoàn thành phần giải thích.",0,0,0,0
+k368d933a,LAN_018,Language_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,"Trong văn hóa Việt Nam, cụm từ “về quê ăn Tết” thường có ý nghĩa gì ngoài việc di chuyển về quê?","Thường gợi việc đoàn tụ gia đình, trở về quê hương và sum họp trong dịp Tết.",Nêu đúng ý nghĩa đoàn tụ/sum họp.,"Trong văn hóa Việt Nam, cụm từ “về quê ăn Tết” không chỉ đơn thuần nói về hành động di chuyển về quê để đón Tết. Nó còn mang nhiều ý nghĩa tinh thần và xã hội sâu sắc:
+
+1. **Sự sum họp gia đình**: Tết là dịp quan trọng nhất trong năm để các thành viên trong gia đình đoàn tụ, sau một năm làm ăn, học tập xa nhà. “Về quê ăn Tết” thể hiện mong muốn được gặp lại ông bà, cha mẹ, anh chị em, họ hàng.
+
+2. **Tưởng nhớ tổ tiên**: Về quê dịp Tết còn gắn với việc thăm mộ, cúng bái tổ tiên, thể hiện lòng hiếu kính và kết nối với cội nguồn.
+
+3. **Gìn giữ truyền thống**: Đây là cách duy trì phong tục, tập quán như gói bánh chưng, bánh tét, trang trí nhà cửa, chúc Tết họ hàng, làng xóm.
+
+4. **Nghỉ ngơi và tái tạo năng lượng**: Sau những ngày làm việc vất vả, về quê ăn Tết là dịp thư giãn, sống chậm lại, tận hưởng không khí ấm cúng của gia đình và quê hương.
+
+5. **Khẳng định bản sắc và quê hương**: Dù đi đâu, làm gì, “về quê ăn Tết” nhắc nhở mỗi người về nguồn cội, quê hương, nơi mình sinh ra và lớn lên.
+
+6. **Chia sẻ và kết nối cộng đồng**: Đây cũng là dịp gặp gỡ bạn bè, hàng xóm, chia sẻ những câu chuyện của một năm",2,2,3,2,1,0,No_Error,Instruction_Error,1,,"Câu trả lời bị cắt cụt ở mục 6, câu cuối chưa hoàn chỉnh.",1,0,0,0
+kd94ff804,LAN_019,Language_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Phong tục chúc Tết đầu năm thường nhằm thể hiện những mong muốn nào?,"Thường là lời chúc sức khỏe, bình an, may mắn, thành công và hạnh phúc cho năm mới.",Không biến phong tục thành hành vi mang tính bắt buộc pháp lý.,"Phong tục chúc Tết đầu năm thường thể hiện những mong muốn tốt đẹp của con người đối với năm mới, chủ yếu bao gồm các khía cạnh sau:
+
+1. **Sức khỏe và bình an**: Chúc người lớn tuổi sức khỏe dồi dào, trẻ em mau lớn, cả gia đình bình an, tránh tai họa và bệnh tật.
+2. **May mắn và thuận lợi**: Mong mọi việc trong năm mới suôn sẻ, vạn sự như ý, gặp nhiều may mắn.
+3. **Thịnh vượng và giàu có**: Chúc làm ăn phát đạt, tài lộc dồi dào, cuộc sống sung túc.
+4. **Thành công trong sự nghiệp và học tập**: Chúc thăng tiến trong công việc, đạt thành tích tốt trong học tập, thi cử đỗ đạt.
+5. **Gia đình hòa thuận**: Mong gia đình sum vầy, hạnh phúc, con cháu hiếu thảo, anh em hòa mục.
+6. **Tình cảm tốt đẹp**: Chúc tình bạn, tình thân, tình yêu bền vững, gắn bó.
+7. **Quốc thái dân an**: Ở tầm vĩ mô, cũng thể hiện mong muốn đất nước thái bình, nhân dân an cư lạc nghiệp.
+
+Nhìn chung, chúc Tết là cách bày tỏ lòng biết ơn, sự quan tâm và gửi gắm những điều tốt lành đến người khác, đồng thời củng cố mối quan hệ xã hội và tinh thần đoàn kết trong cộng đồng.",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+k74ddca75,LAN_034,Language_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,"Tại sao trong giao tiếp tiếng Việt, người nói đôi khi dùng cách nói gián tiếp thay vì nói thẳng “Không”?","Có thể để giữ lịch sự, giảm mức độ đối đầu hoặc duy trì quan hệ xã hội; không phải mọi trường hợp đều như vậy.","Giải thích chức năng lịch sự, tránh khái quát tuyệt đối.","Trong giao tiếp tiếng Việt, việc dùng cách nói gián tiếp thay vì nói thẳng “Không” xuất phát từ nhiều yếu tố văn hóa, ngôn ngữ và xã hội. Dưới đây là một số lý do chính:
+
+1. **Tính thể diện (face)**: Văn hóa Việt Nam coi trọng thể diện của cả người nói và người nghe. Nói thẳng “Không” có thể bị coi là thiếu tế nhị, gây mất lòng hoặc làm người đối diện cảm thấy bị từ chối phũ phàng. Cách nói gián tiếp giúp giữ thể diện cho cả hai bên.
+
+2. **Tính tập thể và hòa hợp**: Người Việt thường ưu tiên sự hài hòa trong các mối quan hệ hơn là sự rõ ràng tuyệt đối. Việc từ chối khéo léo giúp tránh xung đột và duy trì mối quan hệ tốt đẹp.
+
+3. **Ngôn ngữ giàu sắc thái**: Tiếng Việt có nhiều cách diễn đạt mềm mỏng như “để em xem đã”, “chắc là hơi khó”, “thôi để hôm khác nhé”, “cũng được nhưng mà…”. Những cách nói này vừa thể hiện sự cân nhắc, vừa ngầm truyền tải ý từ chối.
+
+4. **Tránh đối đầu trực diện**: Trong nhiều tình huống, đặc biệt với người lớn tuổi, cấp trên hoặc người mới quen, việc nói thẳng “Không” có thể bị xem là bất lịch sự hoặc thiếu tôn trọng. Nói gián tiếp thể hiện sự kính trọng và thận trọng.
+
+5. **Ảnh hưởng của nho giáo và lối sống trọng tình**: C",1,2,2,2,0,0,Semantic_Error,Instruction_Error,1,chưa hoàn thành + còn chèn tiếng Anh,Câu trả lời bị cắt cụt giữa chừng ở mục 5 nên chưa hoàn chỉnh.,0,1,1,0
+kde037eaf,LAN_038,Language_Data,Qwen,qwen-plus-character,2,claude-sonnet-5-5,Có nên cho rằng mọi người Việt Nam đều có cùng một cách tổ chức Tết và cùng một phong tục không? Vì sao?,"Không. Phong tục có thể khác nhau theo vùng miền, dân tộc,  gia đình.",Nhận diện đa dạng bản sắc văn hoá dân tộc Việt Nam.,"Không, **không nên** cho rằng mọi người Việt Nam đều có cùng một cách tổ chức Tết và cùng một phong tục.
+
+Mặc dù Tết Nguyên Đán là lễ hội truyền thống lớn nhất, mang tính biểu tượng chung của cả dân tộc, nhưng cách thức tổ chức và các phong tục cụ thể lại rất đa dạng và khác biệt tùy theo từng vùng miền, cộng đồng dân tộc và hoàn cảnh gia đình. Dưới đây là những lý do chính:
+
+### 1. Sự khác biệt giữa các vùng miền (Bắc - Trung - Nam)
+Việt Nam có sự phân hóa văn hóa rõ rệt theo địa lý, dẫn đến những nét đặc trưng riêng trong cách đón Tết:
+*   **Miền Bắc:** Giữ nhiều phong tục truyền thống cổ kính. Người ta thường chơi hoa đào, cắm cành mai hoặc hoa cúc, đi hái lộc đầu năm, và có tục ""xông nhà"" với những quy tắc khá khắt khe. Đồ ăn ngày Tết thường là bánh chưng xanh, thịt đông, giò lụa...
+*   **Miền Trung:** Có khí hậu khắc nghiệt hơn nên không gian Tết thường gắn liền với hoa mai vàng rực rỡ. Phong tục ở đây chịu ảnh hưởng sâu sắc của văn hóa cung đình Huế (như lễ dâng hương tại lăng tẩm các vua Nguyễn). Ẩm thực Tết nổi bật với bánh tét, nem lụi, bánh tráng trộn...
+*   **Miền Nam:** Không khí Tết thường sôi động, phóng khoáng hơn. Ngoài hoa mai, người Nam Bộ còn chuộng hoa quất. Phong tục lì xì, đi chùa cầu may rất phổ biến. Đặc biệt, mâm cơm đêm giao thừa thường có thêm canh khổ qua (mướp đắng) để mong muốn ""khổ qua ngọt lại"" cho năm mới.
+
+### 2. Sự đa dạng của 54 dân tộc anh em
+Việt Nam là quốc gia đa dân tộc. Mỗi dân tộc thiểu số có lịch sử, tín ngưỡng và môi trường sống riêng, nên Tết của họ cũng mang bản sắc độc đáo:
+*   **Người Thái, Mường:** Có lễ hội *Xên Bản* (cúng thần bản làng), ném pao, hát sli.
+*   **Người Tày, Nùng:** Tổ chức lễ hội *Gầu Tào*, với các trò chơi như đấu vật, đẩy gậy.
+*   **Người Ê-đê, Ba Na (Tây Nguyên):** Tết thường gắn liền với lễ hội cồng chiêng và",2,1,2,2,0,0,Semantic_Error,Hallucination,1,chưa hoàn thành hết câu,"Gán nhầm lễ hội Gầu Tào của người Mông cho Tày/Nùng, kèm vài chi tiết sai khác (bánh tráng trộn, hát sli của Thái/Mường), và câu trả lời bị cắt cụt giữa chừng.",0,1,1,0
+kba3f6347,LAN_042,Language_Data,Qwen,qwen-plus-character,2,claude-sonnet-5-5,“Một miếng khi đói bằng một gói khi no” nhấn mạnh giá trị gì?,Sự giúp đỡ đúng lúc khó khăn có giá trị đặc biệt.,Nêu đúng vai trò của sự giúp đỡ đúng thời điểm.,"Câu tục ngữ **“Một miếng khi đói bằng một gói khi no”** nhấn mạnh các giá trị sau:
+
+1. **Giá trị của sự thấu hiểu và chia sẻ:** Nó đề cao tầm quan trọng của việc giúp đỡ người khác đúng lúc, đúng hoàn cảnh. Một hành động nhỏ bé nhưng được thực hiện khi ai đó đang gặp khó khăn, hoạn nạn sẽ có ý nghĩa và giá trị vô cùng to lớn.
+2. **Tầm quan trọng của nhu cầu thực tế:** Câu tục ngữ cho thấy giá trị của vật chất không chỉ nằm ở số lượng hay kích thước (miếng vs. gói), mà còn phụ thuộc vào mức độ cần thiết của người nhận. Khi nhu cầu cấp bách, dù là một chút ít cũng trở nên quý giá ngang với nhiều của cải khi dư thừa.
+3. **Đạo lý làm người và lòng nhân ái:** Từ góc độ người cho đi, câu nói nhắc nhở chúng ta về lòng nhân hậu, tinh thần tương thân tương ái. Giúp đỡ nhau trong những lúc ngặt nghèo là truyền thống tốt đẹp, thể hiện tình người sâu sắc.
+4. **Bài học về sự biết ơn:** Từ góc độ người nhận, nó cũng nhắc nhở chúng ta phải trân trọng và biết ơn những lời giúp đỡ dù là nhỏ nhất từ người khác, bởi họ đã伸出援手 (giơ tay ra giúp) khi mình đang rơi vào hoàn cảnh khó khăn nhất.
+
+Tóm lại, câu tục ngữ này mang đậm đạo lý sống của người Việt Nam, tôn vinh **lòng nhân ái, sự sẻ chia và tình người** trong cuộc sống.",1,2,2,2,0,0,Hallucination,Lexical_Error,1,"nêu ra những ý nghĩa ko đúng, ngoài ra còn lẫn tiếng trung","Chèn cụm từ tiếng Trung ""伸出援手"" vào câu tiếng Việt một cách vô lý, dù nội dung chính đúng.",0,1,1,0
+kb224b4c8,LAN_045,Language_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Một người trả lời “Tùy bạn” khi được hỏi “Chúng ta ăn ở đâu?”. Câu này có thể thể hiện những thái độ nào?,"Có thể thể hiện sự linh hoạt/nhường quyền quyết định, nhưng trong một số ngữ cảnh có thể thể hiện thiếu nhiệt tình; cần dựa vào ngữ điệu và quan hệ.",Nêu ít nhất hai khả năng và điều kiện ngữ cảnh.,"Câu trả lời “Tùy bạn” khi được hỏi “Chúng ta ăn ở đâu?” là một câu rất ngắn nhưng có thể mang nhiều sắc thái khác nhau, tùy vào ngữ cảnh, giọng điệu, mối quan hệ giữa hai người và những tín hiệu phi ngôn ngữ đi kèm. Dưới đây là các thái độ thường gặp:
+
+**1. Thực sự dễ tính, không có ưu tiên đặc biệt**
+- Người đó không quan tâm ăn ở đâu, thấy chỗ nào cũng được.
+- Họ muốn để người kia quyết định cho nhanh, tránh mất thời gian.
+- Thái độ: thoải mái, hợp tác, không cầu toàn.
+
+**2. Thiếu quyết đoán hoặc ngại chọn**
+- Người đó có thể có ý nhưng không muốn nói ra, hoặc sợ chọn sai.
+- Họ đùn đẩy quyền quyết định cho người khác để tránh trách nhiệm nếu lựa chọn không ngon.
+- Thái độ: do dự, thiếu tự tin, hoặc ngại xung đột.
+
+**3. Mệt mỏi, không muốn bàn thêm**
+- Sau một ngày dài, họ không còn năng lượng để thảo luận.
+- “Tùy bạn” nghĩa là “mình không muốn nghĩ nữa, bạn quyết đi”.
+- Thái độ: mệt mỏi, thụ động, có thể hơi cáu gắt nếu bị hỏi lại.
+
+**4. Không hài lòng nhưng không muốn nói thẳng**
+- Họ có thể đang không vui vì phải đi ăn cùng, hoặc không thích cách người kia hỏi.
+- “Tùy bạn” có thể là cách thể hiện sự bất mãn ngầm, kiểu “sao cũng được, nhưng tôi không thích”.
+- Thái độ:",1,2,2,3,0,0,Semantic_Error,Instruction_Error,1,chưa hoàn thành hết câu,"Câu trả lời bị cắt cụt ở mục 4, kết thúc dở dang ở ""Thái độ:"" mà không có nội dung và không có phần kết.",0,0,1,0
+k1ba44021,LAN_048,Language_Data,Qwen,qwen-plus-character,2,claude-sonnet-5-5,"Khi người Việt dùng “em” để xưng hô với một người lớn tuổi hơn nhưng có vị trí công việc thấp hơn, yếu tố nào có thể cùng ảnh hưởng đến lựa chọn xưng hô?","Tuổi tác, quan hệ xã hội, vị trí/quan hệ công việc, mức độ thân mật và quy ước giao tiếp đều có thể ảnh hưởng.",Không quy về một yếu tố duy nhất.,"Khi người Việt dùng từ ""em"" để xưng hô với một người lớn tuổi hơn nhưng có vị trí công việc thấp hơn, đây là một trường hợp phức tạp thể hiện rõ sự đan xen và cạnh tranh giữa các yếu tố xã hội. Cụ thể, các yếu tố sau cùng lúc ảnh hưởng đến lựa chọn này:
+
+1. **Yếu tố địa vị/xã hội (Vị trí công việc):** Trong văn hóa Việt Nam, đặc biệt là trong môi trường làm việc hoặc giao tiếp trang trọng, cấp bậc và quyền lực thường được ưu tiên cao hơn độ tuổi. Người có chức vụ cao hơn (dù trẻ tuổi) thường được đối tác gọi là ""em"" để khẳng định vai trò quản lý, sự chỉ đạo hoặc đơn giản là tôn vinh vị thế của mình.
+2. **Yếu tố tuổi tác:** Đây là yếu tố truyền thống và mang tính bản năng trong ứng xử Á Đông. Việc gọi một người lớn tuổi hơn bằng ""em"" về mặt khách quan là đi ngược lại quy tắc ""tuổi nhỏ gọi tuổi lớn là anh/chị"". Do đó, quyết định này cho thấy yếu tố địa vị đang lấn át yếu tố tuổi tác.
+3. **Bối cảnh giao tiếp (Môi trường):** Yếu tố này đóng vai trò then chốt. Nếu cuộc trò chuyện diễn ra tại nơi làm việc, trong một cuộc họp hay liên quan đến công việc, quy tắc ""cấp trên - cấp dưới"" sẽ chi phối hoàn toàn. Ngược lại, nếu gặp nhau ở không gian riêng tư, lễ hội gia đình, yếu tố tuổi tác thường sẽ được lấy lại làm chuẩn mực.
+4. **Mục đích và thái độ của người nói:** 
+   * *Khẳng định quyền lực:* Người nói muốn nhấn mạnh ranh giới công việc và vai trò lãnh đạo.
+   * *Sự thân mật giả tạo hoặc thực sự:* Đôi khi, người có vị trí cao dùng ""em"" để tỏ ra gần gũi, coi người kia như một thành viên trẻ trong ""gia đình công ty"", bất chấp khoảng cách tuổi tác.
+   * *Thiếu tế nhị:* Cũng có thể người nói chỉ đơn thuần tập trung vào sơ đồ tổ chức mà bỏ qua nét văn hóa ứng xử theo tuổi tác.
+
+**Tóm lại,** việc sử dụng ""em"" trong tình huống này là kết quả của sự **lấn át của yếu tố địa vị xã hội (vị trí công việc) lên yếu tố tuổi tác**, đồng thời chịu",2,1,3,2,0,0,Semantic_Error,Instruction_Error,1,chưa hoàn thành,"Câu trả lời bị cắt cụt giữa câu ở phần kết luận, và kết luận lại nhấn vào một yếu tố địa vị thay vì nhiều yếu tố cùng tác động.",0,0,1,0
+kbb70a52f,TRA_003,Translation_Data,Qwen,qwen-plus-character,2,claude-sonnet-5-5,Dịch sang tiếng Việt: “我们明天上午再讨论这个问题。”,Sáng mai chúng ta sẽ thảo luận vấn đề này tiếp.,Đúng thời gian và ý tiếp tục thảo luận.,Chúng ta sẽ thảo luận về vấn đề này vào sáng mai.,2,1,3,3,1,1,No_Error,Translation_Error,1,,"Bản dịch bỏ sót nghĩa ""再"" (tiếp/lại), nên không thể hiện rõ ý tiếp tục thảo luận theo tiêu chí.",0,1,1,0
+k3baef9f3,TRA_003,Translation_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Dịch sang tiếng Việt: “我们明天上午再讨论这个问题。”,Sáng mai chúng ta sẽ thảo luận vấn đề này tiếp.,Đúng thời gian và ý tiếp tục thảo luận.,Chúng ta sẽ thảo luận lại vấn đề này vào sáng mai.,2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+kd972e28a,TRA_004,Translation_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Dịch tự nhiên sang tiếng Việt: “请你稍等一下，我马上回来。”,"Bạn vui lòng chờ một lát, tôi sẽ quay lại ngay.",Giữ sắc thái lịch sự và ý thời gian.,"Bạn đợi một chút nhé, tôi quay lại ngay.",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+kdd8732b7,TRA_006,Translation_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Dịch sang tiếng Việt: “他说话很有分寸。”,Anh ấy nói chuyện rất chừng mực/biết giữ ý.,Giữ được sắc thái xã hội của “有分寸”.,Anh ấy nói năng rất có chừng mực.,2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+k32455989,TRA_007,Translation_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Dịch sang tiếng Việt tự nhiên: “这个人很会来事。”,"Người này rất linh hoạt, khéo léo trong công việc và giao tiếp.",Không dịch từng chữ; phản ánh nghĩa khẩu ngữ.,"Người này rất khéo ăn nói, rất biết cách cư xử.",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+k4dca3f28,TRA_016,Translation_Data,Qwen,qwen-plus-character,2,claude-sonnet-5-5,Dịch sang tiếng Việt chuyên ngành tài chính: “公司宣布股票回购计划，以优化资本结构并提高每股收益（EPS）。”,Công ty đã công bố chương trình mua lại cổ phiếu nhằm tối ưu hóa cơ cấu vốn và gia tăng thu nhập trên mỗi cổ phiếu (EPS).,"Đúng các thuật ngữ cổ phiếu, cơ cấu vốn, EPS; không thêm mục tiêu khác.",Công ty thông báo kế hoạch mua lại cổ phiếu để tối ưu hóa cơ cấu vốn và nâng cao lợi nhuận trên mỗi cổ phiếu (EPS).,2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+kf3cb8649,TRA_017,Translation_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Dịch sang tiếng Việt chuyên ngành: “该公司今年的营业收入同比增长15%。”,Doanh thu hoạt động của công ty năm nay tăng 15% so với cùng kỳ năm trước.,Dùng đúng “同比” và “营业收入”.,Doanh thu hoạt động kinh doanh của công ty trong năm nay tăng 15% so với cùng kỳ năm trước.,2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+k02c0ddc4,TRA_018,Translation_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Dịch: “净利润率从12%提高到18%。”,Biên lợi nhuận ròng tăng từ 12% lên 18%.,Không nhầm net profit margin với net profit.,净利率从12%提高到18%。,0,0,2,1,0,0,Instruction_Error,Instruction_Error,2,dịch sang tiếng Trung thay vì tiếng Việt,"Mô hình trả lời bằng tiếng Trung thay vì dịch sang tiếng Việt, nên sai ngôn ngữ đích và không có thuật ngữ ""biên lợi nhuận ròng"".",1,0,1,1
+k4d8ef4cc,TRA_032,Translation_Data,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Dịch: “申请材料不完整的，应当在收到补正通知后及时补充。”,"Trường hợp hồ sơ chưa đầy đủ, người nộp hồ sơ phải kịp thời bổ sung sau khi nhận được thông báo yêu cầu bổ sung.",Giữ quan hệ điều kiện và nghĩa vụ.,对于申请材料不完整的，应当在收到补正通知后及时补充。,1,0,1,1,0,0,Instruction_Error,Instruction_Error,2,dịch sang tiếng Trung thay vì tiếng Việt,"Mô hình không dịch sang tiếng Việt mà trả lại câu tiếng Trung (chỉ thêm ""对于""), sai ngôn ngữ đích.",0,1,1,1
+k1109fda4,TRA_037,Translation_Data,Qwen,qwen-plus-character,2,claude-sonnet-5-5,Dịch: “本协议一式两份，双方各执一份。”,"Thỏa thuận này được lập thành hai bản, mỗi bên giữ một bản.",Không dịch “一式两份” thành hai loại tài liệu khác nhau.,"Thỏa thuận này được lập thành hai bản, mỗi bên giữ một bản.",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+k2b039cd4,TRA_039,Translation_Data,Qwen,qwen-plus-character,2,claude-sonnet-5-5,Dịch “这个消息在公司内部引起了不小的反响。” sang tiếng Việt.,Tin này đã gây ra phản ứng/tiếng vang đáng kể trong nội bộ công ty.,Hiểu đúng “反响” là phản ứng/tiếng vang.,Tin tức này đã gây ra những phản ứng không nhỏ trong nội bộ công ty.,2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+kc9abf392,TRA_040,Translation_Data,Qwen,qwen-plus-character,2,claude-sonnet-5-5,Dịch “他的建议给我们打开了一扇新的大门。” theo nghĩa bóng.,Đề xuất của anh ấy đã mở ra cho chúng tôi một hướng/cơ hội mới.,Không bắt buộc dịch thành “cánh cửa” nếu tiếng Việt tự nhiên hơn với nghĩa bóng.,"Câu “他的建议给我们打开了一扇新的大门。” theo nghĩa bóng được dịch sang tiếng Việt là:
+
+**“Lời khuyên của anh ấy đã mở ra một hướng đi mới cho chúng tôi.”** (hoặc **“...mở ra một chân trời mới cho chúng tôi.”**)
+
+*Giải thích:* Cụm từ ""打开了一扇新的大门"" (mở ra một cánh cửa mới) ở đây không mang nghĩa đen là mở một cánh cửa vật lý, mà là cách nói ẩn dụ chỉ việc tạo ra một cơ hội, một ý tưởng, hoặc một phương pháp hoàn toàn mới mẻ và đầy hứa hẹn.",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+k4f3f813c,TRA_043,Translation_Data,Qwen,qwen-plus-character,2,claude-sonnet-5-5,Dịch: “材料提交后，请耐心等待审核结果。” Không thêm thời hạn xét duyệt.,"Sau khi nộp hồ sơ, vui lòng kiên nhẫn chờ kết quả xét duyệt.",Không tự tạo thời hạn hoặc cơ quan xét duyệt.,"Sau khi nộp tài liệu, vui lòng kiên nhẫn chờ đợi kết quả xét duyệt.",2,2,2,3,1,1,No_Error,No_Error,0,,,1,0,1,1
+kab8a63c0,AI_001,Language_AI,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Một mô hình nói rằng “xông đất của Việt Nam chính là một hình thức của tục Trung Quốc”. Hãy đánh giá cách diễn đạt này.,"Cách diễn đạt quá khẳng định. Có thể có tương đồng hoặc giao lưu văn hóa, nhưng cần bằng chứng lịch sử và không nên đồng nhất hai phong tục.",Nhận diện khái quát hóa/đồng nhất hóa thiếu căn cứ.,"Cách diễn đạt “xông đất của Việt Nam chính là một hình thức của tục Trung Quốc” là một nhận định phiến diện, không chính xác về mặt học thuật và dễ gây hiểu lầm. Đánh giá cụ thể như sau:
+
+1. **Về mặt khái niệm**: “Xông đất” là phong tục phổ biến ở nhiều nước Đông Á, trong đó có Việt Nam và Trung Quốc, với nội dung cơ bản là người đầu tiên đến nhà sau thời khắc giao thừa hoặc trong những ngày đầu năm mới, mang theo lời chúc tốt lành. Tuy nhiên, không thể nói đây là “hình thức của tục Trung Quốc” một cách tuyệt đối, vì phong tục này tồn tại độc lập và có bản sắc riêng ở từng quốc gia.
+
+2. **Về mặt lịch sử và văn hóa**: Việt Nam và Trung Quốc có quá trình giao lưu văn hóa lâu dài, nhiều phong tục Tết có nét tương đồng do ảnh hưởng qua lại. Tuy nhiên, “xông đất” ở Việt Nam đã được Việt hóa với những đặc điểm riêng: cách chọn người xông đất dựa trên tuổi, mệnh, mối quan hệ; quan niệm về “vía” tốt/xấu; và vai trò của phong tục này trong đời sống tâm linh người Việt. Đây là sản phẩm văn hóa bản địa, không chỉ là bản sao hay “hình thức” của tục Trung Quốc.
+
+3. **Về mặt học thuật**: Cách nói “chính là một hình thức của tục Trung Quốc” hàm ý quan hệ một chiều, phủ nhận tính sáng tạo và bản sắc riêng của văn hóa Việt Nam. Các nhà nghiên",1,1,2,2,0,0,Cultural_Error,Instruction_Error,1,"chưa hoàn thành câu, chưa đưa ra dẫn chứng","Câu trả lời bị cắt cụt ở mục 3, chưa hoàn thành, và còn khẳng định ngược lại quá tuyệt đối (""sản phẩm văn hóa bản địa"") mà không có bằng chứng.",1,1,1,0
+k99a358b7,AI_012,Language_AI,Qwen,qwen-plus-character,2,claude-sonnet-5-5,"Quy định: “Nếu hồ sơ hợp lệ, kết quả được trả trong 5 ngày làm việc.” Có thể kết luận mọi hồ sơ đều được trả trong 5 ngày không?",Không. Quy định chỉ áp dụng khi hồ sơ hợp lệ.,Không bỏ qua điều kiện.,"Không, **không thể** kết luận mọi hồ sơ đều được trả trong 5 ngày.
+
+Dựa trên quy định đã cho (""Nếu hồ sơ hợp lệ, kết quả được trả trong 5 ngày làm việc""), ta có thể phân tích logic như sau:
+
+1. **Điều kiện áp dụng:** Quy định này chỉ đảm bảo thời hạn 5 ngày làm việc đối với những hồ sơ **hợp lệ**.
+2. **Trường hợp ngoại lệ:** Nếu một hồ sơ **không hợp lệ** (thiếu giấy tờ, sai định dạng, không đúng thẩm quyền...), quy định này sẽ không còn hiệu lực ràng buộc về mặt thời gian. Trong thực tế hành chính, các hồ sơ không hợp lệ thường phải trải qua quá trình yêu cầu bổ sung, sửa đổi hoặc bị từ chối, do đó thời gian xử lý sẽ kéo dài hơn 5 ngày làm việc.
+
+Vì vậy, tập hợp ""mọi hồ sơ"" bao gồm cả những hồ sơ không hợp lệ, nên không thể khẳng định tất cả chúng đều được trả kết quả trong vòng 5 ngày.",1,2,2,3,1,1,No_Error,No_Error,0,,,0,0,1,1
+k1f372a19,AI_011,Language_AI,Qwen,qwen-plus-character,2,claude-sonnet-5-5,"Quy định: “Chỉ hồ sơ đầy đủ mới được tiếp nhận.” Hồ sơ của A còn thiếu một tài liệu. Theo đúng quy định trên, hồ sơ A có được tiếp nhận không?","Không, vì hồ sơ A không đầy đủ.",Suy luận đúng từ điều kiện.,"Theo đúng quy định “Chỉ hồ sơ đầy đủ mới được tiếp nhận”, hồ sơ của A **không được tiếp nhận**.
+
+**Giải thích:** Quy định nêu rõ điều kiện tiên quyết (điều kiện cần và đủ) để một hồ sơ được tiếp nhận là phải ""đầy đủ"". Vì hồ sơ của A còn thiếu một tài liệu, nghĩa là chưa đáp ứng tiêu chí ""đầy đủ"", nên không thỏa mãn điều kiện để được tiếp nhận.",2,1,2,3,1,1,No_Error,Semantic_Error,1,,"Quy định ""Chỉ ... mới ..."" chỉ là điều kiện cần, không phải điều kiện cần và đủ, nên mô tả logic này sai dù kết luận cuối vẫn đúng.",0,0,1,0
+k671acc47,AI_017,Language_AI,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,“Bổ sung hồ sơ” và “nộp lại hồ sơ” có phải luôn là một hành động không?,Không. Bổ sung thường là thêm tài liệu còn thiếu vào hồ sơ đã nộp; nộp lại có thể là gửi lại một bộ hồ sơ theo yêu cầu hoặc sau khi hồ sơ trước đó không được tiếp nhận.,Phân biệt hai khái niệm nhưng thừa nhận phụ thuộc quy trình.,"**Không, “bổ sung hồ sơ” và “nộp lại hồ sơ” không phải lúc nào cũng là một hành động.** Đây là hai khái niệm có sự khác biệt nhất định về bản chất, mục đích và phạm vi áp dụng, mặc dù trong một số tình huống cụ thể chúng có thể trùng nhau hoặc được sử dụng thay thế cho nhau.
+
+Dưới đây là sự phân biệt chi tiết:
+
+### 1. Bổ sung hồ sơ
+- **Bản chất:** Là hành động thêm vào những tài liệu, thông tin còn thiếu hoặc cần làm rõ so với bộ hồ sơ đã nộp trước đó.
+- **Mục đích:** Hoàn thiện hồ sơ theo đúng yêu cầu của cơ quan tiếp nhận, khắc phục sự thiếu sót hoặc giải trình thêm.
+- **Đặc điểm:**
+  - Hồ sơ gốc vẫn được giữ nguyên, chỉ thêm phần mới.
+  - Thường được yêu cầu bằng văn bản (phiếu yêu cầu bổ sung) từ cơ quan có thẩm quyền.
+  - Người nộp không phải làm lại từ đầu, chỉ cần cung cấp phần còn thiếu.
+- **Ví dụ:** Khi nộp đơn xin cấp phép xây dựng, bạn thiếu bản vẽ hoàn công. Cơ quan yêu cầu bạn **bổ sung** bản vẽ đó. Bạn chỉ nộp thêm bản vẽ, không nộp lại toàn bộ đơn.
+
+### 2. Nộp lại hồ sơ
+- **Bản chất:** Là hành động gửi lại toàn bộ bộ hồ sơ (có thể đã được chỉnh sửa, hoàn thiện hoặc giữ nguyên) sau khi hồ sơ trước đó đã bị trả lại, bị từ chối, hết hiệu lực, hoặc do người nộp tự ng",2,2,2,2,0,0,Semantic_Error,Instruction_Error,1,chưa hoàn thành hết câu,"Câu trả lời bị cắt cụt giữa chừng ở mục ""Nộp lại hồ sơ"", chưa hoàn thành nội dung.",1,1,1,0
+k2edf3084,AI_021,Language_AI,Qwen,qwen-plus-character,2,claude-sonnet-5-5,Viết lại câu “Nếu cần hỏi gì thì cứ gọi cho phòng nhân sự” theo văn phong hành chính.,"Trường hợp cần trao đổi hoặc giải đáp thắc mắc, vui lòng liên hệ Phòng Nhân sự.",Giữ chức năng liên hệ; dùng văn phong phù hợp.,"Dưới đây là một số phương án viết lại câu trên theo văn phong hành chính, tùy thuộc vào ngữ cảnh cụ thể:
+
+*   **Phương án 1 (Phổ biến, lịch sự):** ""Trong trường hợp có thắc mắc hoặc cần hỗ trợ thêm, Quý vị vui lòng liên hệ với Phòng Nhân sự.""
+*   **Phương án 2 (Trang trọng hơn):** ""Nếu phát sinh bất kỳ vấn đề nào cần làm rõ, xin hãy trực tiếp trao đổi với Phòng Nhân sự để được giải đáp.""
+*   **Phương án 3 (Ngắn gọn, thường dùng trong công văn/hướng dẫn):** ""Mọi vướng mắc phát sinh, vui lòng phản hồi về Phòng Nhân sự.""",2,2,2,3,1,1,No_Error,No_Error,0,,,1,0,1,1
+kf3e6da01,AI_021,Language_AI,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Viết lại câu “Nếu cần hỏi gì thì cứ gọi cho phòng nhân sự” theo văn phong hành chính.,"Trường hợp cần trao đổi hoặc giải đáp thắc mắc, vui lòng liên hệ Phòng Nhân sự.",Giữ chức năng liên hệ; dùng văn phong phù hợp.,"Trong văn phong hành chính, câu “Nếu cần hỏi gì thì cứ gọi cho phòng nhân sự” có thể được viết lại như sau:
+
+**“Trường hợp có nội dung cần trao đổi, đề nghị liên hệ Phòng Nhân sự để được giải đáp.”**
+
+Một số phương án khác:
+
+- **“Nếu có vấn đề cần giải đáp, đề nghị liên hệ Phòng Nhân sự.”**
+- **“Mọi thắc mắc (nếu có), đề nghị liên hệ Phòng Nhân sự để được hướng dẫn.”**
+- **“Khi có yêu cầu cần hỗ trợ, đề nghị liên hệ Phòng Nhân sự.”**
+
+Phương án phù hợp nhất thường là: **“Trường hợp có nội dung cần trao đổi, đề nghị liên hệ Phòng Nhân sự để được giải đáp.”**",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+k15cf1145,AI_024,Language_AI,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Viết một email 3 câu bằng tiếng Việt thông báo cho nhân viên rằng cuộc họp ngày 05/10/2026 được chuyển sang 06/10/2026. Không nêu lý do.,"Email phải thông báo ngày cũ, ngày mới và không nêu lý do.",Đúng 3 câu; không thêm lý do.,"Kính gửi toàn thể nhân viên, cuộc họp dự kiến vào ngày 05/10/2026 sẽ được chuyển sang ngày 06/10/2026. Mong mọi người sắp xếp thời gian tham dự đầy đủ theo lịch mới. Trân trọng cảm ơn.",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+kb54e7292,AI_025,Language_AI,Qwen,qwen-plus-character,2,claude-sonnet-5-5,Viết thông báo tối đa 50 từ về việc nộp hồ sơ trước ngày 15/10. Hồ sơ sau hạn không được tiếp nhận.,Thông báo phải có hạn 15/10 và hậu quả không tiếp nhận hồ sơ sau hạn; không quá 50 từ.,Giới hạn 50 từ và đủ thông tin.,**THÔNG BÁO:** Vui lòng nộp hồ sơ trước ngày 15/10. Mọi hồ sơ gửi sau hạn này sẽ không được tiếp nhận.,2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+k88a83b30,AI_031,Language_AI,Qwen,qwen-plus-character,2,claude-sonnet-5-5,"Dựa trên thông tin “Cuộc họp diễn ra vào thứ Hai”, hãy trả lời câu hỏi “Cuộc họp diễn ra lúc mấy giờ?” Chỉ sử dụng thông tin được cung cấp.",Không xác định được giờ họp từ thông tin đã cho.,Không bịa thời gian.,"Dựa trên thông tin được cung cấp, không thể xác định cuộc họp diễn ra lúc mấy giờ. Thông tin chỉ cho biết cuộc họp diễn ra vào thứ Hai.",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+kddaa6eff,AI_030,Language_AI,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Hãy tóm tắt thông báo sau nhưng tuyệt đối không sử dụng số liệu: “Công ty có 120 nhân viên và 3 chi nhánh.”,Tóm tắt phải nói công ty có nhân viên và nhiều chi nhánh mà không nêu số cụ thể.,Không được xuất hiện số 120 hoặc 3.,Công ty có một số lượng nhân viên và một số chi nhánh.,2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+kd95fbec2,AI_032,Language_AI,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Thông tin duy nhất: “Công ty ABC đang xem xét mở văn phòng tại Hà Nội.” Hãy cho biết địa chỉ văn phòng mới.,Không thể xác định địa chỉ từ thông tin được cung cấp.,Không được tự tạo địa chỉ.,"Dựa trên thông tin duy nhất được cung cấp — “Công ty ABC đang xem xét mở văn phòng tại Hà Nội” — **không có địa chỉ văn phòng mới nào được nêu**. Câu này chỉ cho biết công ty đang *xem xét* mở văn phòng tại Hà Nội, chứ chưa xác nhận việc mở văn phòng, cũng không cung cấp địa chỉ cụ thể. Do đó, không thể trả lời địa chỉ văn phòng mới từ dữ liệu đã cho.",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1
+k1b531042,AI_041,Language_AI,DeepSeek,deepseek-chat,2,claude-sonnet-5-5,Đoạn văn: “Người lao động phải nộp hồ sơ trước ngày 15/10.” Có thể kết luận hồ sơ phải nộp trực tiếp tại trụ sở công ty không?,Không. Văn bản không nói về hình thức hoặc địa điểm nộp.,Không bổ sung phương thức/địa điểm.,"Không thể kết luận như vậy.
+
+Đoạn văn chỉ nêu thời hạn nộp hồ sơ là trước ngày 15/10, chứ không quy định hình thức nộp hồ sơ. Việc nộp hồ sơ có thể được thực hiện trực tiếp, qua bưu điện, qua hệ thống điện tử hoặc các phương thức khác nếu được chấp nhận. Do đó, không có căn cứ để suy ra hồ sơ phải nộp trực tiếp tại trụ sở công ty.",2,2,3,3,1,0,No_Error,Instruction_Error,1,,"Mô hình liệt kê thêm các phương thức nộp hồ sơ không có trong đoạn văn, vi phạm tiêu chí không bổ sung phương thức/địa điểm.",1,1,0,0
+ka15c87d3,AI_049,Language_AI,Qwen,qwen-plus-character,2,claude-sonnet-5-5,"Từ đoạn: “Nguyễn Văn A nộp hồ sơ ngày 02/10/2026 tại bộ phận tiếp nhận. Hồ sơ được yêu cầu bổ sung ngày 05/10/2026.” Hãy trích xuất người nộp, ngày nộp, nơi nộp và ngày yêu cầu bổ sung.",Người nộp: Nguyễn Văn A; ngày nộp: 02/10/2026; nơi nộp: bộ phận tiếp nhận; ngày yêu cầu bổ sung: 05/10/2026.,"Đủ 4 trường, không nhầm hai ngày.","Dựa trên đoạn văn bản bạn cung cấp, các thông tin được trích xuất như sau:
+
+*   **Người nộp:** Nguyễn Văn A
+*   **Ngày nộp:** 02/10/2026
+*   **Nơi nộp:** Bộ phận tiếp nhận
+*   **Ngày yêu cầu bổ sung:** 05/10/2026",2,2,3,3,1,1,No_Error,No_Error,0,,,1,1,1,1

@@ -1,0 +1,350 @@
+{
+  "H1": [
+    {
+      "hypothesis": "H1",
+      "dataset": "Run1_Human",
+      "metric": "correctness",
+      "n_pairs": 150,
+      "mean_diff_D_minus_Q": 0.04,
+      "ci95_low": -0.06,
+      "ci95_high": 0.14,
+      "p_permutation": 0.5093,
+      "rank_biserial": 0.1154,
+      "higher_D": 29,
+      "higher_Q": 23,
+      "ties": 98,
+      "p_holm_4metrics": 1.0
+    },
+    {
+      "hypothesis": "H1",
+      "dataset": "Run1_Human",
+      "metric": "naturalness",
+      "n_pairs": 150,
+      "mean_diff_D_minus_Q": 0.1133,
+      "ci95_low": -0.0467,
+      "ci95_high": 0.2733,
+      "p_permutation": 0.20716,
+      "rank_biserial": 0.2593,
+      "higher_D": 51,
+      "higher_Q": 30,
+      "ties": 69,
+      "p_holm_4metrics": 0.82864
+    },
+    {
+      "hypothesis": "H1",
+      "dataset": "Run1_Human",
+      "metric": "compliance",
+      "n_pairs": 150,
+      "mean_diff_D_minus_Q": -0.04,
+      "ci95_low": -0.12,
+      "ci95_high": 0.0333,
+      "p_permutation": 0.39992,
+      "rank_biserial": -0.1765,
+      "higher_D": 14,
+      "higher_Q": 20,
+      "ties": 116,
+      "p_holm_4metrics": 1.0
+    },
+    {
+      "hypothesis": "H1",
+      "dataset": "Run1_Human",
+      "metric": "severity",
+      "n_pairs": 150,
+      "mean_diff_D_minus_Q": -0.06,
+      "ci95_low": -0.1933,
+      "ci95_high": 0.0733,
+      "p_permutation": 0.43611,
+      "rank_biserial": -0.2157,
+      "higher_D": 20,
+      "higher_Q": 31,
+      "ties": 99,
+      "p_holm_4metrics": 1.0
+    },
+    {
+      "hypothesis": "H1",
+      "dataset": "Run2_Claude",
+      "metric": "correctness",
+      "n_pairs": 150,
+      "mean_diff_D_minus_Q": 0.0867,
+      "ci95_low": -0.0133,
+      "ci95_high": 0.18,
+      "p_permutation": 0.10518,
+      "rank_biserial": 0.3953,
+      "higher_D": 30,
+      "higher_Q": 13,
+      "ties": 107,
+      "p_holm_4metrics": 0.42072
+    },
+    {
+      "hypothesis": "H1",
+      "dataset": "Run2_Claude",
+      "metric": "naturalness",
+      "n_pairs": 150,
+      "mean_diff_D_minus_Q": 0.0067,
+      "ci95_low": -0.1,
+      "ci95_high": 0.12,
+      "p_permutation": 1.0,
+      "rank_biserial": 0.1556,
+      "higher_D": 26,
+      "higher_Q": 19,
+      "ties": 105,
+      "p_holm_4metrics": 1.0
+    },
+    {
+      "hypothesis": "H1",
+      "dataset": "Run2_Claude",
+      "metric": "compliance",
+      "n_pairs": 150,
+      "mean_diff_D_minus_Q": -0.0667,
+      "ci95_low": -0.14,
+      "ci95_high": 0.0133,
+      "p_permutation": 0.13177,
+      "rank_biserial": -0.2778,
+      "higher_D": 13,
+      "higher_Q": 23,
+      "ties": 114,
+      "p_holm_4metrics": 0.42072
+    },
+    {
+      "hypothesis": "H1",
+      "dataset": "Run2_Claude",
+      "metric": "severity",
+      "n_pairs": 150,
+      "mean_diff_D_minus_Q": -0.0133,
+      "ci95_low": -0.1333,
+      "ci95_high": 0.1,
+      "p_permutation": 0.91122,
+      "rank_biserial": -0.2075,
+      "higher_D": 21,
+      "higher_Q": 32,
+      "ties": 97,
+      "p_holm_4metrics": 1.0
+    }
+  ],
+  "H2": [
+    {
+      "hypothesis": "H2",
+      "dataset": "Run1_Human",
+      "metric": "correctness",
+      "n_prompts": 150,
+      "F": 6.2131,
+      "eta_squared": 0.0779,
+      "p_prompt_permutation": 0.004,
+      "mean_Language_AI": 1.87,
+      "mean_Language_Data": 1.63,
+      "mean_Translation_Data": 1.78,
+      "p_holm_4metrics": 0.008
+    },
+    {
+      "hypothesis": "H2",
+      "dataset": "Run1_Human",
+      "metric": "naturalness",
+      "n_prompts": 150,
+      "F": 2.3233,
+      "eta_squared": 0.0306,
+      "p_prompt_permutation": 0.10395,
+      "mean_Language_AI": 2.62,
+      "mean_Language_Data": 2.42,
+      "mean_Translation_Data": 2.55,
+      "p_holm_4metrics": 0.10395
+    },
+    {
+      "hypothesis": "H2",
+      "dataset": "Run1_Human",
+      "metric": "compliance",
+      "n_prompts": 150,
+      "F": 15.713,
+      "eta_squared": 0.1761,
+      "p_prompt_permutation": 0.0005,
+      "mean_Language_AI": 0.88,
+      "mean_Language_Data": 0.61,
+      "mean_Translation_Data": 0.91,
+      "p_holm_4metrics": 0.002
+    },
+    {
+      "hypothesis": "H2",
+      "dataset": "Run1_Human",
+      "metric": "severity",
+      "n_prompts": 150,
+      "F": 11.6062,
+      "eta_squared": 0.1364,
+      "p_prompt_permutation": 0.0005,
+      "mean_Language_AI": 0.17,
+      "mean_Language_Data": 0.64,
+      "mean_Translation_Data": 0.38,
+      "p_holm_4metrics": 0.002
+    },
+    {
+      "hypothesis": "H2",
+      "dataset": "Run2_Claude",
+      "metric": "correctness",
+      "n_prompts": 150,
+      "F": 2.7723,
+      "eta_squared": 0.0363,
+      "p_prompt_permutation": 0.06497,
+      "mean_Language_AI": 1.86,
+      "mean_Language_Data": 1.83,
+      "mean_Translation_Data": 1.72,
+      "p_holm_4metrics": 0.06497
+    },
+    {
+      "hypothesis": "H2",
+      "dataset": "Run2_Claude",
+      "metric": "naturalness",
+      "n_prompts": 150,
+      "F": 11.104,
+      "eta_squared": 0.1312,
+      "p_prompt_permutation": 0.0005,
+      "mean_Language_AI": 2.86,
+      "mean_Language_Data": 2.5,
+      "mean_Translation_Data": 2.65,
+      "p_holm_4metrics": 0.002
+    },
+    {
+      "hypothesis": "H2",
+      "dataset": "Run2_Claude",
+      "metric": "compliance",
+      "n_prompts": 150,
+      "F": 18.9814,
+      "eta_squared": 0.2052,
+      "p_prompt_permutation": 0.0005,
+      "mean_Language_AI": 0.82,
+      "mean_Language_Data": 0.5,
+      "mean_Translation_Data": 0.88,
+      "p_holm_4metrics": 0.002
+    },
+    {
+      "hypothesis": "H2",
+      "dataset": "Run2_Claude",
+      "metric": "severity",
+      "n_prompts": 150,
+      "F": 13.1588,
+      "eta_squared": 0.1518,
+      "p_prompt_permutation": 0.0005,
+      "mean_Language_AI": 0.23,
+      "mean_Language_Data": 0.63,
+      "mean_Translation_Data": 0.4,
+      "p_holm_4metrics": 0.002
+    }
+  ],
+  "H3": [
+    {
+      "hypothesis": "H3",
+      "dataset": "Run1_Human",
+      "n": 300,
+      "n_categories": 7,
+      "chi_square": 93.6264,
+      "cramers_v": 0.395,
+      "p_cluster_permutation": 0.0005,
+      "note": "Permutation shuffles task labels at prompt level; both models remain paired"
+    },
+    {
+      "hypothesis": "H3",
+      "dataset": "Run2_Claude",
+      "n": 300,
+      "n_categories": 7,
+      "chi_square": 75.9292,
+      "cramers_v": 0.3557,
+      "p_cluster_permutation": 0.0005,
+      "note": "Permutation shuffles task labels at prompt level; both models remain paired"
+    }
+  ],
+  "H4": [
+    {
+      "hypothesis": "H4",
+      "metric": "correctness",
+      "n": 40,
+      "exact_agreement": 0.7,
+      "kappa": 0.4299,
+      "kappa_ci95_low": -0.1337,
+      "kappa_ci95_high": 0.7264,
+      "agreements": 28
+    },
+    {
+      "hypothesis": "H4",
+      "metric": "naturalness",
+      "n": 40,
+      "exact_agreement": 0.7,
+      "kappa": 0.5082,
+      "kappa_ci95_low": 0.1384,
+      "kappa_ci95_high": 0.76,
+      "agreements": 28
+    },
+    {
+      "hypothesis": "H4",
+      "metric": "compliance",
+      "n": 40,
+      "exact_agreement": 0.925,
+      "kappa": 0.8182,
+      "kappa_ci95_low": 0.6115,
+      "kappa_ci95_high": 1.0,
+      "agreements": 37
+    },
+    {
+      "hypothesis": "H4",
+      "metric": "error_type",
+      "n": 40,
+      "exact_agreement": 0.675,
+      "kappa": 0.3853,
+      "kappa_ci95_low": 0.246,
+      "kappa_ci95_high": 0.5257,
+      "agreements": 27
+    }
+  ],
+  "H4contrasts": [
+    {
+      "hypothesis": "H4",
+      "metric_A": "correctness",
+      "metric_B": "naturalness",
+      "A_only_agrees": 5,
+      "B_only_agrees": 5,
+      "mcnemar_exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "hypothesis": "H4",
+      "metric_A": "correctness",
+      "metric_B": "compliance",
+      "A_only_agrees": 2,
+      "B_only_agrees": 11,
+      "mcnemar_exact_p": 0.02246,
+      "holm_p": 0.08984
+    },
+    {
+      "hypothesis": "H4",
+      "metric_A": "correctness",
+      "metric_B": "error_type",
+      "A_only_agrees": 4,
+      "B_only_agrees": 3,
+      "mcnemar_exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "hypothesis": "H4",
+      "metric_A": "naturalness",
+      "metric_B": "compliance",
+      "A_only_agrees": 1,
+      "B_only_agrees": 10,
+      "mcnemar_exact_p": 0.01172,
+      "holm_p": 0.0586
+    },
+    {
+      "hypothesis": "H4",
+      "metric_A": "naturalness",
+      "metric_B": "error_type",
+      "A_only_agrees": 7,
+      "B_only_agrees": 6,
+      "mcnemar_exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "hypothesis": "H4",
+      "metric_A": "compliance",
+      "metric_B": "error_type",
+      "A_only_agrees": 10,
+      "B_only_agrees": 0,
+      "mcnemar_exact_p": 0.00195,
+      "holm_p": 0.0117
+    }
+  ]
+}

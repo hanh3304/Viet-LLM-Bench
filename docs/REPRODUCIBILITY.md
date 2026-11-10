@@ -1,17 +1,18 @@
-# Reproducibility
+# Reproducing the archived statistical results
 
-This repository is staged. **The CSV files must be uploaded into `data/` before the scripts can run.**
+The released files contain a complete **analysis-ready** dataset and the scripts for tests H1–H4. Python >=3.10 and `requirements.txt` are required. No language-model API keys are required for this stage.
 
-When data files are present, use Python 3.10+:
+```sh
+python scripts/validate_data.py
+python -m pip install -r requirements.txt
+python scripts/reproduce_hypotheses.py
+python scripts/verify_reference_results.py
+```
 
-1. `python scripts/validate_data.py`
-2. `python -m pip install -r requirements.txt`
-3. `python scripts/reproduce_hypotheses.py`
+The first script checks row counts, unique keys, joins, response preservation, the held-out matching, score ranges and the documented review flags. The statistical script computes paired prompt-level model comparisons, prompt-level task permutation tests, clustered error-type association tests, and human–Claude agreement. The last script checks that all output records exactly match `results/hypothesis_results_reference.json`.
 
-Expected structural sizes: prompts=150, model outputs=600, Run 1 human=300, Run 2 Claude=300, matched=40, flags=2. The reproduction script uses fixed RNG seed 20261109 and writes `results/hypothesis_results_reproduced.json`.
+Monte Carlo permutations and bootstrap resampling use a documented fixed RNG seed. Reproduction requires retaining the archived ordering of `heldout_matched.csv`, as the exact bootstrap sample paths depend on row order. To remove this incidental dependency in future analyses, a new release should explicitly sort on stable identifiers *and generate a new reference result* rather than silently changing the current reference.
 
-Statistical reproduction is distinct from **response generation**: original inference prompts, exact sampling parameters and API snapshots were not fully established in the archived files.
+**Different scope:** These scripts reproduce **statistics from archived labels**, not original model API responses, exact model provider versions or Judge predictions. The experimental code in `pipeline_v0_2/` is a later refactor and is not proof that the historical 600 outputs can be regenerated verbatim.
 
-`model_outputs.csv` originally stored timestamps as Excel serials, without independently validated timezone. The formerly held-out 40 examples are disclosed in the proposed dataset and should not be used as a fresh hidden test set.
-
-No DOI, arXiv identifier or public-repository archival status is claimed at this stage.
+The 63 strict-rubric QC flags remain in the dataset and in H1–H4 analyses. They are not automatically treated as wrong or deleted. Human–Claude metrics are agreement, not human-annotator consensus accuracy. A single 40-item human held-out set cannot independently validate every error type.

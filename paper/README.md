@@ -1,5 +1,9 @@
-# Paper source — pending upload
+# Manuscript draft and source
 
-The prepared research bundle contains a XeLaTeX manuscript, figures, Markdown and a PDF snapshot. It is a **preprint draft**, not peer-reviewed, with no assigned arXiv identifier.
+- `main.tex` — XeLaTeX-compatible manuscript source.
+- `manuscript.md` — Markdown edition of the same earlier preprint draft.
+- `VietLLMBench_Preprint.pdf` — previously compiled preview PDF.
+- `figures/` — original figures used in the manuscript.
+- `DATA_QUALITY_ADDENDUM.md` — important post-draft audit findings.
 
-Upload the source and figure files from the v0.1.0 package, check bibliographic and rights details, and verify all figures render before any public release. Never add invented DOI, arXiv or ORCID identifiers.
+**Before arXiv submission or public Zenodo deposit:** incorporate the 63 annotation QC warnings and other details from the addendum into the body of the paper, verify all references and model settings, then recompile the PDF. The current PDF is a **draft**, not a final signed-off submission.

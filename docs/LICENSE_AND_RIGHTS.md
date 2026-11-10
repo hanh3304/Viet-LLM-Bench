@@ -1,11 +1,14 @@
-# License and third-party rights
+# License, rights, and restrictions before public release
 
-**Release status:** Licenses are not finalized by the author. The repository remains private pending review.
+**No license is granted for the dataset in this staging release.** The repository should remain Private until a human rights review has been completed.
 
-The prepared release bundle proposes MIT for author-controlled analysis code and CC BY 4.0 for original, author-owned prompts, references and annotations. These are **proposals**, not licenses automatically assigned to all files.
+Potentially different rights apply to:
 
-Model responses in the outputs, annotation sheets and spreadsheets may contain third-party generated content; repository upload does not grant any new rights over those responses. Source text within prompts and reference answers may have separate provenance and copyright conditions. Confirm relevant API/provider terms and remove or restrict data that cannot lawfully be redistributed.
+1. Original prompts, reference answers and annotations written by the researcher.
+2. Verbose DeepSeek and Qwen outputs that may be governed by service/provider terms.
+3. Embedded source sentences, cultural expressions, third-party material and administrative examples.
+4. Statistical scripts and manuscript text created and edited during the project.
 
-The prepared bundle's regex scan did not identify obvious email, Vietnamese phone or common API-token formats, but this does not guarantee privacy or copyright clearance. Manually review names, workplace data, quoted text and secrets.
+A future author-approved release may license original research code separately from author-owned dataset fields, but **do not apply CC BY 4.0 to the entire dataset or MIT to all code without confirming ownership and intent**. If model response redistribution is not cleared, create a restricted or reduced dataset deposit and document the omitted fields.
 
-For Zenodo, document precisely which materials are covered by each license; do not assert that a CC BY license automatically covers third-party text.
+Do not upload credentials, private Google Drive identifiers, token logs, `*.env` files, or copies of raw research spreadsheets containing unknown incidental information. A basic regex scan returned zero obvious email, Vietnamese phone or API-key patterns in the exported fields; that is not an exhaustive privacy review.

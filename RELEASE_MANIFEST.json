@@ -1,0 +1,18 @@
+{
+  "version": "0.2.1",
+  "date": "2026-11-10",
+  "release_status": "private-staging",
+  "canonical_source": "data(2).xlsx",
+  "counts": {
+    "prompts": 150,
+    "model_outputs": 600,
+    "run1_human": 300,
+    "run2_claude": 300,
+    "heldout_matched": 40,
+    "review_flags": 63,
+    "normalization_events": 1897
+  },
+  "data_modification_policy": "No original model response or annotation score was rewritten",
+  "doi": null,
+  "license": "pending-rights-review"
+}

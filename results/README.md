@@ -1,5 +1,5 @@
-# Statistical results — pending upload
+# Statistical results (archived reference)
 
-Import reference JSON, reproduced JSON, and supplementary statistical workbooks from the prepared v0.1.0 ZIP.
+`hypothesis_results_reference.json` was the archived set of exploratory H1–H4 results. `hypothesis_results_reproduced.json` was recomputed from this release's CSVs with the fixed-seed script, and all records agree exactly. The hypothesis tables in the XLSX supplements are supplied for convenient inspection.
 
-Run `python scripts/reproduce_hypotheses.py` after uploading all the CSVs. It produces `hypothesis_results_reproduced.json`. All tests are exploratory, with Holm correction as defined in the analysis code. An insignificant model difference does not establish model equivalence.
+Statistical reproduction does not confirm original API generation parameters or resolve the 63 label-quality warnings. Re-annotation should be represented as a separately versioned dataset and sensitivity analysis rather than retrospectively altering this fixed reference.

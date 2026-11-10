@@ -1,0 +1,64 @@
+source,identifier,prompt_id,model,run,issue,score,error_type,action,status
+RUN1_HUMAN,LAN_001,LAN_001,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_003,LAN_003,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_004,LAN_004,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/3/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_004,LAN_004,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1; Strict rubric: No_Error iff severity=0",1/3/1/1,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_009,LAN_009,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/3/0/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_013,LAN_013,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_014,LAN_014,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_016,LAN_016,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_022,LAN_022,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_023,LAN_023,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_024,LAN_024,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/1/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_030,LAN_030,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_032,LAN_032,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_032,LAN_032,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/3/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_033,LAN_033,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_039,LAN_039,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_040,LAN_040,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/1/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,LAN_044,LAN_044,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,TRA_003,TRA_003,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/3/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,TRA_004,TRA_004,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,TRA_008,TRA_008,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/1/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,TRA_009,TRA_009,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,TRA_017,TRA_017,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/3/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,TRA_018,TRA_018,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,TRA_029,TRA_029,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,TRA_039,TRA_039,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,TRA_041,TRA_041,Qwen,1,Strict rubric: No_Error iff severity=0,2/3/1/1,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,TRA_048,TRA_048,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1; Strict rubric: No_Error iff severity=0",2/2/1/2,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,TRA_048,TRA_048,DeepSeek,1,Strict rubric: No_Error iff severity=0,2/3/1/2,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,TRA_049,TRA_049,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_007,AI_007,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_009,AI_009,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/1/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_009,AI_009,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_010,AI_010,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_011,AI_011,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_012,AI_012,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/1/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_013,AI_013,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/3/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_016,AI_016,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/3/1/1,Lexical_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_017,AI_017,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_018,AI_018,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_024,AI_024,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_029,AI_029,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_030,AI_030,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/1/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_033,AI_033,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_034,AI_034,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_035,AI_035,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/1/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_036,AI_036,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/3/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_037,AI_037,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_038,AI_038,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_041,AI_041,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_043,AI_043,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_044,AI_044,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_045,AI_045,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1; Strict rubric: No_Error iff severity=0",2/2/1/2,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_045,AI_045,DeepSeek,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_046,AI_046,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/1/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_048,AI_048,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/1/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+RUN1_HUMAN,AI_050,AI_050,Qwen,1,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/0,No_Error,Review against original annotator guidelines; do not auto-recode,unresolved
+HELDOUT_HUMAN,k1f372a19,AI_011,Qwen,2,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/NA,No_Error,Review borderline human re-annotation; do not auto-recode,unresolved
+HELDOUT_HUMAN,k2edf3084,AI_021,Qwen,2,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/NA,No_Error,Review borderline human re-annotation; do not auto-recode,unresolved
+HELDOUT_HUMAN,k4f3f813c,TRA_043,Qwen,2,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/NA,No_Error,Review borderline human re-annotation; do not auto-recode,unresolved
+HELDOUT_HUMAN,kefeb6432,LAN_008,Qwen,2,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/2/1/NA,No_Error,Review borderline human re-annotation; do not auto-recode,unresolved
+HELDOUT_HUMAN,k99a358b7,AI_012,Qwen,2,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",1/2/1/NA,No_Error,Review borderline human re-annotation; do not auto-recode,unresolved
+HELDOUT_HUMAN,k18c127c4,LAN_009,DeepSeek,2,"Strict rubric: No_Error iff correctness=2,naturalness=3,compliance=1",2/2/1/NA,No_Error,Review borderline human re-annotation; do not auto-recode,unresolved

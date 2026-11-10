@@ -1,23 +1,25 @@
-# Zenodo deposit preparation
+# Zenodo deposit metadata — draft (not published)
 
-**Proposed resource type:** Dataset (if using a separate benchmark-data deposit).
+**Resource type:** Dataset (if archived as a data record rather than a GitHub software-release snapshot)
 
-**Title:** Viet-LLM-Bench: Vietnamese Task-Specific Evaluation of DeepSeek and Qwen
+**Suggested title:** Viet-LLM-Bench: Vietnamese Task-Specific Evaluation of DeepSeek and Qwen (Dataset and Annotations, v0.2.1)
 
-**Creator:** Hai Anh Lai (verify preferred author name spelling and affiliation before publication).
+**Creator:** Hai Anh Lai (confirm spelling, affiliation and optional ORCID with the author)
 
-**Version:** 0.1.0 (candidate; not published).
+**Version:** v0.2.1 (provisional)
 
-**Keywords:** Vietnamese NLP; large language models; multilingual benchmark; error taxonomy; LLM-as-a-Judge; DeepSeek; Qwen; human annotation.
+**Keywords:** Vietnamese; large language models; DeepSeek; Qwen; multilingual evaluation; error analysis; human–Claude agreement; linguistic benchmarking.
 
-**Suggested description:** A focused Vietnamese-language evaluation dataset containing 150 prompts in three task categories, 600 model outputs from DeepSeek and Qwen across two runs, 300 human and 300 Claude-based annotations, and 40 human–Claude matched cases for judge-reliability analysis. Associated scripts implement exploratory paired model tests, task-category comparisons, error-type association and chance-corrected inter-judge agreement.
+**Description:** This exploratory research dataset comprises 150 Vietnamese-language prompts in three functional categories, 600 stored model outputs from DeepSeek and Qwen across two runs, 300 human labels in Run 1, 300 Claude labels in Run 2, and 40 matched re-annotations. The deposit is accompanied by a codebook, data-cleaning event log, QC flags, hypothesis tests H1–H4 and statistical reproduction scripts. Annotation review remains open for 63 strict-rubric compatibility warnings. The deposit should not be interpreted as a human consensus gold standard or a representative sample of all Vietnamese usage.
 
-**DOI:** Not yet assigned. Do not insert a fabricated identifier.
+**Related GitHub repository:** https://github.com/hanh3304/Viet-LLM-Bench (currently Private)
 
-**GitHub repository:** https://github.com/hanh3304/Viet-LLM-Bench (private while staged; repository URL alone is not proof of a public release).
+**DOI:** Pending; never fabricate.
 
-**License:** Not finalized; confirm rights over prompt data, original references and third-party generated responses. Separate licensing by material may be required.
+**License:** Pending manual authorization and model-output redistribution review. A public DOI cannot safely be issued until this is resolved.
 
-**Related identifiers:** Add actual public GitHub release and arXiv identifiers only when available.
+**Funding:** Not independently established; confirm with author.
 
-Choose whether to use GitHub–Zenodo automatic release or a separately uploaded Dataset record. Avoid duplicate canonical DOI claims for identical archives.
+**Publication:** Preprint source in `paper/`, not yet assigned an arXiv identifier.
+
+If automatic GitHub–Zenodo releases are enabled later, clearly distinguish the archived GitHub software snapshot from the separate dataset DOI, or choose only one canonical dataset archive.

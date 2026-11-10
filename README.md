@@ -1,64 +1,63 @@
 # Viet-LLM-Bench
 
-**Vietnamese task-specific evaluation of DeepSeek and Qwen, including linguistic error analysis and a human–Claude judge-reliability study.**
+**A task-oriented Vietnamese evaluation dataset for two Chinese-developed language models, with linguistic error annotations and human–Claude judge validation.**
 
-**Status:** Private research repository, release candidate v0.1.0. Exploratory, not peer reviewed. Maintainer: Hai Anh Lai.
+**Release candidate:** `v0.2.1` | **Status:** exploratory research, not peer reviewed | **Repository:** private while licensing and annotation review remain open.
 
-> **Upload status (2026-11-09):** Repository documentation and analysis scripts are being assembled first. The complete benchmark CSV/XLSX and manuscript PDF are supplied separately in the author's release bundle and **must not be assumed present in this repository** until uploaded and checked. Do not publish a Zenodo release/DOI or make this repository public without completing [the release review](docs/PUBLIC_RELEASE_REVIEW.md).
+## Research at a glance
 
-## Research design
-
-| Component | Count | Qualification |
+| Component | Records | Interpretation |
 | --- | ---: | --- |
-| Vietnamese prompts | 150 | 50 in each task category |
-| Model outputs | 600 | 2 models × 2 generations × 150 prompts |
-| Run 1 human annotations | 300 | One human annotator |
-| Run 2 Claude annotations | 300 | Recorded judge identifier: `claude-sonnet-5-5` |
-| Matched human–Claude evaluations | 40 | Run 2; disclosed after validation |
+| Vietnamese prompts | 150 | 50 per task category |
+| Model responses | 600 | 2 models × 2 runs × 150 prompts |
+| Human labels (Run 1) | 300 | One human annotator |
+| Claude labels (Run 2) | 300 | Stored identifier `claude-sonnet-5-5` |
+| Human re-annotations of Run 2 | 40 | Matched, previously blinded set |
+| Strict-rubric review warnings | 63 | 57 Run 1 + 6 held-out; **not automatically relabelled** |
 
-Original task labels are retained:
-- **Language_Data:** idioms, proverbs, cultural and pragmatic expressions.
-- **Translation_Data:** Vietnamese/Chinese translation and domain-specific registers.
-- **Language_AI:** extraction, rewriting, generation and instruction-driven language tasks.
+Model identifiers in the source file: `deepseek-chat` and `qwen-plus-character`. Their exact model snapshots and API parameters cannot be independently reconstructed from the provided workbook.
 
-Data record identifiers include `deepseek-chat` and `qwen-plus-character`. Their exact historical API/model snapshots and sampling settings have not been independently established.
+Original task categories are preserved: `Language_Data` (Vietnamese idioms, cultural and pragmatic language), `Translation_Data` (translation and register-specific tasks), and `Language_AI` (instruction-following operations, information extraction and text generation).
 
-## Main exploratory findings
+## Repository contents
 
-1. Paired DeepSeek–Qwen differences did not reach significance after Holm correction; absence of significance is **not proof of equivalence**.
-2. Performance varied across task groups, notably compliance and error severity; these are associations, not causal effects.
-3. Error-type distribution depended on task category (Cramér's V approximately .395 in human Run 1, .356 in Claude Run 2).
-4. Exact human–Claude agreement on 40 matched responses: 70.0% correctness, 70.0% naturalness, 92.5% instruction compliance, 67.5% primary error type.
+- [`data/`](data/) — seven CSV tables, source fingerprints, a detailed normalization log, a QC workbook and flags.
+- [`docs/DATA_DICTIONARY.md`](docs/DATA_DICTIONARY.md) — fields, label scales and join keys.
+- [`docs/DATA_QUALITY_REPORT.md`](docs/DATA_QUALITY_REPORT.md) — transparent audit, outstanding issues and non-destructive cleaning policy.
+- [`scripts/`](scripts/) — structural tests, reproduction of H1–H4, reference-output comparison.
+- [`results/`](results/) — full hypothesis-test tables and the reference/reproduced JSON.
+- [`paper/`](paper/) — preprint draft, source and figures; review its data-quality addendum before submission.
+- [`pipeline_v0_2/`](pipeline_v0_2/) — modular generation/judging utilities; separate from the archived experiments.
+- [`docs/PUBLIC_RELEASE_REVIEW.md`](docs/PUBLIC_RELEASE_REVIEW.md) — mandatory tasks before public licensing, GitHub Release or Zenodo deposit.
 
-**Design caveat:** Run 1 was human-scored, and Run 2 Claude-scored. Do not interpret cross-run score differences as pure generation effects.
+## Reproduce the statistical analysis
 
-## Repository layout
+Python 3.10+:
 
-- `data/`: CSV outputs, reference and annotation records **pending upload**; schema in [data dictionary](docs/DATA_DICTIONARY.md).
-- `scripts/`: structural validation and H1–H4 analysis code.
-- `results/`: statistical result snapshots **pending upload**.
-- `paper/`: paper and figures **pending upload**.
-- `docs/`: methodology, provenance, licensing and release documentation.
-- `CITATION.cff`: provisional citation metadata without a DOI.
+```bash
+python scripts/validate_data.py
+python -m pip install -r requirements.txt
+python scripts/reproduce_hypotheses.py
+python scripts/verify_reference_results.py
+```
 
-## How to reproduce after uploading the data
+The validation and statistical scripts do not call paid model APIs or rewrite the source CSVs. The fixed-seed results were checked against the previously archived H1–H4 reference output. See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
 
-Requires Python 3.10 or later. From repository root:
+## Findings (exploratory)
 
-1. `python scripts/validate_data.py`
-2. `python -m pip install -r requirements.txt`
-3. `python scripts/reproduce_hypotheses.py`
+1. Paired model differences were not statistically significant after Holm correction; this is **not** proof of equivalence.
+2. Instruction compliance and error severity varied by task category, but prompt difficulty and task content may be confounded.
+3. Error-type distribution was associated with task category in both Run 1 and Run 2.
+4. On 40 matched cases, human–Claude exact agreement was 70.0% correctness, 70.0% naturalness, 92.5% compliance and 67.5% primary error category. This does not establish a human consensus gold standard.
 
-The statistical script reads **archived annotations**, not live model APIs; it does not regenerate the 600 answers or Claude judgments. See [reproducibility notes](docs/REPRODUCIBILITY.md).
+## Quality-control and interpretation warning
 
-## Data rights and public-release review
+**No human or Claude annotation score was silently altered.** Source workbook placeholders `1663` were converted to missing values in documented fields. In the released **derived** Run 2 CSV, the 40 independently matched human annotations were filled into previously blank `human_re_*` columns for convenience. The separate blind source and cleaning-events log are retained. The 63 rubric warnings require manual review and may reflect the original annotation rubric rather than definite annotation errors. They were **not excluded** when reproducing H1–H4.
 
-Do **not** assume original prompts, references, proprietary source texts or verbatim third-party model responses are authorized for redistribution. No dataset license is finalized. See [licenses and rights](docs/LICENSE_AND_RIGHTS.md) and the [release review checklist](docs/PUBLIC_RELEASE_REVIEW.md).
+Run 1 was scored by one human, whereas Run 2 was scored by Claude. Differences between runs therefore conflate response generation with evaluator effects. The old `gpt_` prefix is a historical column name; it is **not** evidence that GPT performed Run 2 scoring.
 
-## Citation
+## Availability and citation
 
-The [citation metadata](CITATION.cff) names the author and current dataset version without inventing a Zenodo DOI, arXiv ID or journal acceptance. Cite a version-specific DOI **only after an actual Zenodo deposit**.
+The repository must remain **Private** until the author checks personal information, prompt/reference provenance, model-output redistribution terms and appropriate licenses. There is **no DOI or arXiv identifier** associated with this staged snapshot. [`CITATION.cff`](CITATION.cff) contains provisional creator and version metadata.
 
-## Contact
-
-Use GitHub Issues when the repository becomes public; no personal email is included.
+The code and data do **not** automatically share one license; read [`docs/LICENSE_AND_RIGHTS.md`](docs/LICENSE_AND_RIGHTS.md). Do not treat this exploratory benchmark as a representative census of Vietnamese model performance.

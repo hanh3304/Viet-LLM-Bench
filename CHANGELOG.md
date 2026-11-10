@@ -1,9 +1,16 @@
 # Changelog
 
-## v0.1.0 — staging, 2026-11-09
+## v0.2.1 — 2026-11-10 (private research release candidate)
 
-- Created private repository structure for an exploratory Vietnamese benchmark.
-- Added provisional citation metadata and public-release review checklist.
-- Added documentation on data keys, human/Claude evaluation, statistical analysis and licensing.
-- Dataset CSV/XLSX, figure and manuscript files remain pending import from the prepared release bundle.
-- No GitHub Release, Zenodo DOI or arXiv identifier exists for this staging commit.
+- Published all six original study/annotation tables as text-preserving UTF-8 CSVs, plus a separate source held-out human table.
+- Removed 1,897 documented `1663` placeholders from optional fields and filled 40 verified human re-annotation matches into derived Run 2 labels.
+- Preserved all original human and Claude metric scores and all 600 model responses.
+- Added 63 *unresolved* strict-rubric compatibility flags (57 Run 1, six held-out human) without recoding.
+- Added a 10-sheet styled data workbook, SHA-256 provenance, detailed cleaning log and data-quality report.
+- Reproduced every archived H1–H4 and Human–Claude result exactly from the exported CSVs.
+- Added repository validation/CI and manuscript data-quality addendum.
+- Did not issue a Zenodo DOI, claim public archival or change repository visibility.
+
+## v0.2.0 — refactored pipeline
+
+Original modular generation/judging pipeline merged into `main`; historical scoring labels remain unchanged.
