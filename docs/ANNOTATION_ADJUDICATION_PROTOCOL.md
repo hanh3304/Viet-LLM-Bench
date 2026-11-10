@@ -2,7 +2,7 @@
 
 **Study:** Viet-LLM-Bench  
 **Scope:** 57 human annotations from Run 1 and 6 held-out human reannotations; 63 flagged records.  
-**Status:** *Unresolved quality-control flags, not adjudicated errors.*  
+**Status:** *Unresolved quality-control flags, not adjudicated errors; optional future protocol, not currently being executed.*  
 **Reference dataset:** v0.2.1 (unmodified).  
 **Priority split:** 22 P1, 7 P2, 34 P3.
 
@@ -44,6 +44,6 @@ A score disagreement does not by itself justify an error-type change. For exampl
 - **Sensitivity:** `results/qc_heldout_sensitivity.json` reports a diagnostic that omits six flagged held-out human cases. This is not a corrected analysis because selection was based on the observed labels and is therefore susceptible to bias.
 - The manuscript must disclose unresolved discrepancies and distinguish human coding from LLM judging. Do not claim independent inter-human reliability unless independently obtained.
 
-## Release gate
+## Reporting decision (documentation revision v0.2.3)
 
-Do not call these 63 records “resolved,” do not reissue a corrected H1–H4 report, and do not release a public v0.2.2 dataset until human adjudication decisions and appropriate manuscript disclosure are documented. A private GitHub commit containing *review tools* does not imply the data have been corrected or made public.
+The author has chosen **not** to retrospectively adjudicate or modify these 63 records for the current exploratory preprint. They are documented as unresolved rubric-consistency limitations in Section 7 of the manuscript. This protocol remains available for a separate future study, not a required release gate. Do not describe these flags as resolved, change the archived scores, or reissue corrected H1–H4 statistics. Any future public release still requires privacy, provenance, redistribution-rights and manuscript checks independent of this optional annotation review.

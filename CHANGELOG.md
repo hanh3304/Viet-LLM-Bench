@@ -1,5 +1,13 @@
 # Changelog
 
+## Documentation revision v0.2.3 — 2026-11-10
+
+- Added explicit unresolved annotation-rubric consistency limitation to the English preprint (63 flags: 57 Run 1, six held-out).
+- No archived annotation, dataset value or H1–H4 statistic was modified. The principal Human–Claude agreement remains based on all 40 matched cases.
+- Updated PDF, source manuscript and release checklist; optional adjudication materials remain archived.
+- Dataset version remains v0.2.1. This is a documentation/manuscript revision, not a new dataset release.
+- GitHub remains private pending rights, provenance and final preprint review; no DOI or arXiv acceptance is claimed.
+
 ## v0.2.1 — 2026-11-10 (private research release candidate)
 
 - Published all six original study/annotation tables as text-preserving UTF-8 CSVs, plus a separate source held-out human table.

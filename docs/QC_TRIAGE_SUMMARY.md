@@ -36,3 +36,7 @@ The discrepancies are not confined to one judge metric; for example, removing fl
 - `VietLLMBench_Annotation_Review_v0.2.2.xlsx`: human-friendly review workbook with overview and drop-down fields.
 
 This is a **private quality-control preparation**, not a completed independent reannotation. See `docs/ANNOTATION_ADJUDICATION_PROTOCOL.md`.
+
+## Reporting choice (v0.2.3)
+
+The primary preprint **retains all original annotations** and reports the 63 unresolved QC flags in its Limitations. The blinded review materials are preserved as optional documentation; no new human ratings, relabelled dataset, or corrected H1–H4 estimates are claimed. The n=34 exclusion is not a substitute for the pre-specified n=40 primary agreement analysis.

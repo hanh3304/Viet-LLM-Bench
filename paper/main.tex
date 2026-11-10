@@ -1165,6 +1165,8 @@ would be underpowered. A larger balanced sample, a second qualified
 annotator, and explicit resolution of ambiguous cases would strengthen
 both the reliability estimates and the taxonomy.
 
+An additional limitation concerns the operational consistency of the human annotation rubric. A post hoc quality-control audit flagged 63 historical human-coded records (57 of the 300 Run 1 annotations and six of the 40 held-out human reannotations) because some combinations of dimensional scores and the primary \texttt{No\_Error} label did not satisfy the more restrictive rule implemented in the later automated-judge pipeline. These are not 63 verified annotation mistakes: it is unclear whether the original human instructions imposed that same deterministic mapping, and many flags concern responses rated acceptable rather than maximally natural. All original human and Claude scores and categories were therefore retained, without retroactive relabeling or selective exclusion. Accordingly, error-category prevalence and human--Claude agreement may partly depend on differences in the interpretation of the coding rubric. The principal agreement estimates continue to use all 40 matched cases. A supplementary comparison excluding six flagged held-out cases is descriptive only; exclusion based on the observed labels cannot establish a corrected or less biased reliability estimate. Future work could assess whether a common rubric with independently double-coded examples reduces this ambiguity.
+
 Fifth, the current analysis relies on an ordinal score for correctness
 and naturalness, but mean-based omnibus statistics treat those scales as
 numeric summaries. Permutation methods reduce dependence on normality

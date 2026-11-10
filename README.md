@@ -2,7 +2,7 @@
 
 **A task-oriented Vietnamese evaluation dataset for two Chinese-developed language models, with linguistic error annotations and human–Claude judge validation.**
 
-**Release candidate:** `v0.2.1` | **Status:** exploratory research, not peer reviewed | **Repository:** private while licensing and annotation review remain open.
+**Release candidate:** `v0.2.1` | **Status:** exploratory research, not peer reviewed | **Repository:** private while licensing, provenance and manuscript checks remain open.
 
 ## Research at a glance
 
@@ -52,7 +52,7 @@ The validation and statistical scripts do not call paid model APIs or rewrite th
 
 ## Quality-control and interpretation warning
 
-**No human or Claude annotation score was silently altered.** Source workbook placeholders `1663` were converted to missing values in documented fields. In the released **derived** Run 2 CSV, the 40 independently matched human annotations were filled into previously blank `human_re_*` columns for convenience. The separate blind source and cleaning-events log are retained. The 63 rubric warnings require manual review and may reflect the original annotation rubric rather than definite annotation errors. They were **not excluded** when reproducing H1–H4.
+**No human or Claude annotation score was silently altered.** Source workbook placeholders `1663` were converted to missing values in documented fields. In the released **derived** Run 2 CSV, the 40 independently matched human annotations were filled into previously blank `human_re_*` columns for convenience. The separate blind source and cleaning-events log are retained. The 63 rubric warnings are disclosed as an unresolved annotation-consistency limitation, not treated as confirmed errors or made a condition of the current exploratory analysis. They were **not excluded** when reproducing H1–H4.
 
 Run 1 was scored by one human, whereas Run 2 was scored by Claude. Differences between runs therefore conflate response generation with evaluator effects. The old `gpt_` prefix is a historical column name; it is **not** evidence that GPT performed Run 2 scoring.
 
@@ -62,6 +62,6 @@ The repository must remain **Private** until the author checks personal informat
 
 The code and data do **not** automatically share one license; read [`docs/LICENSE_AND_RIGHTS.md`](docs/LICENSE_AND_RIGHTS.md). Do not treat this exploratory benchmark as a representative census of Vietnamese model performance.
 
-## Annotation audit follow-up (private QC supplement v0.2.2)
+## Annotation audit disclosure (QC supplement v0.2.2; interpretation updated v0.2.3)
 
-A separate, **not yet adjudicated**, quality-control package is now available. It ranks 63 strict-rubric warnings into 22 high-, seven medium-, and 34 low-priority reviews. For independent annotation, use [`data/qc_blinded_review.csv`](data/qc_blinded_review.csv) without consulting the coordinator-only [`data/qc_audit_queue.csv`](data/qc_audit_queue.csv). See [`docs/ANNOTATION_ADJUDICATION_PROTOCOL.md`](docs/ANNOTATION_ADJUDICATION_PROTOCOL.md) and [`docs/QC_TRIAGE_SUMMARY.md`](docs/QC_TRIAGE_SUMMARY.md). The original 300 Human and 300 Claude records, 40 matched labels, and H1–H4 primary statistics are unchanged. This supplement does **not** constitute corrected labels, peer review, a public release or a Zenodo DOI.
+A separate, **not yet adjudicated**, quality-control package is now available. It ranks 63 strict-rubric warnings into 22 high-, seven medium-, and 34 low-priority reviews. The review queue is retained for transparency and **optional** future independent reannotation; no reannotation is planned for the current preprint. See [`docs/ANNOTATION_ADJUDICATION_PROTOCOL.md`](docs/ANNOTATION_ADJUDICATION_PROTOCOL.md) and [`docs/QC_TRIAGE_SUMMARY.md`](docs/QC_TRIAGE_SUMMARY.md). The original 300 Human and 300 Claude records, 40 matched labels, and H1–H4 primary statistics are unchanged. The unresolved rubric differences are now described in the manuscript Limitations. This supplement does **not** constitute corrected labels, peer review, a public release or a Zenodo DOI.

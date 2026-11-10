@@ -42,7 +42,7 @@ The six CSVs underlying the published exploratory H1–H4 analyses were used to 
 
 ### Remaining risks and next steps
 
-1. Resolve the 63 flagged annotations with a written adjudication protocol and, ideally, a second human reviewer; keep original labels and a separate adjudicated version.
+1. Disclose the 63 strict-rubric flags as a limitation without claiming they are confirmed errors. The archived scores and primary H1–H4 results are unchanged; independent adjudication and a second human reviewer are optional extensions rather than a condition of reporting these results.
 2. Verify exact model versions and completion/truncation settings from authentic experiment logs if available. Excel serial timestamps have no independently verified timezone.
 3. Clarify how the 12 calibration examples and 40 held-out examples were selected and whether prompt-ID overlap affected the automated judge.
 4. Check source prompt/reference provenance and rights to redistribute verbatim responses; the regular-expression privacy scan found no obvious emails, Vietnamese phone numbers or common API-key formats, but manual review is still necessary.
