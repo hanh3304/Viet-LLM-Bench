@@ -1,0 +1,50 @@
+{
+  "description": "Unadjusted 40-case estimate and exploratory exclusion sensitivity only",
+  "not_a_corrected_primary_result": true,
+  "exclusion_is_conditioned_on_label_inconsistency": true,
+  "caution": "Excluding cases for their labels can increase agreement mechanically; do not infer judge improvements.",
+  "full_40": {
+    "correctness": {
+      "n": 40,
+      "exact_agreement": 0.7,
+      "kappa": 0.4299
+    },
+    "naturalness": {
+      "n": 40,
+      "exact_agreement": 0.7,
+      "kappa": 0.5082
+    },
+    "compliance": {
+      "n": 40,
+      "exact_agreement": 0.925,
+      "kappa": 0.8182
+    },
+    "error_type": {
+      "n": 40,
+      "exact_agreement": 0.675,
+      "kappa": 0.3853
+    }
+  },
+  "exclude_6_flagged_human": {
+    "correctness": {
+      "n": 34,
+      "exact_agreement": 0.7353,
+      "kappa": 0.5204
+    },
+    "naturalness": {
+      "n": 34,
+      "exact_agreement": 0.8235,
+      "kappa": 0.7135
+    },
+    "compliance": {
+      "n": 34,
+      "exact_agreement": 0.9118,
+      "kappa": 0.8046
+    },
+    "error_type": {
+      "n": 34,
+      "exact_agreement": 0.6471,
+      "kappa": 0.3938
+    }
+  }
+}

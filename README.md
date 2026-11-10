@@ -61,3 +61,7 @@ Run 1 was scored by one human, whereas Run 2 was scored by Claude. Differences b
 The repository must remain **Private** until the author checks personal information, prompt/reference provenance, model-output redistribution terms and appropriate licenses. There is **no DOI or arXiv identifier** associated with this staged snapshot. [`CITATION.cff`](CITATION.cff) contains provisional creator and version metadata.
 
 The code and data do **not** automatically share one license; read [`docs/LICENSE_AND_RIGHTS.md`](docs/LICENSE_AND_RIGHTS.md). Do not treat this exploratory benchmark as a representative census of Vietnamese model performance.
+
+## Annotation audit follow-up (private QC supplement v0.2.2)
+
+A separate, **not yet adjudicated**, quality-control package is now available. It ranks 63 strict-rubric warnings into 22 high-, seven medium-, and 34 low-priority reviews. For independent annotation, use [`data/qc_blinded_review.csv`](data/qc_blinded_review.csv) without consulting the coordinator-only [`data/qc_audit_queue.csv`](data/qc_audit_queue.csv). See [`docs/ANNOTATION_ADJUDICATION_PROTOCOL.md`](docs/ANNOTATION_ADJUDICATION_PROTOCOL.md) and [`docs/QC_TRIAGE_SUMMARY.md`](docs/QC_TRIAGE_SUMMARY.md). The original 300 Human and 300 Claude records, 40 matched labels, and H1–H4 primary statistics are unchanged. This supplement does **not** constitute corrected labels, peer review, a public release or a Zenodo DOI.

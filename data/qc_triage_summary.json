@@ -1,0 +1,28 @@
+{
+  "version": "0.2.2",
+  "n_flagged": 63,
+  "original_labels_modified": 0,
+  "by_priority": {
+    "P1": 22,
+    "P2": 7,
+    "P3": 34
+  },
+  "by_source": {
+    "HELDOUT_HUMAN": 6,
+    "RUN1_HUMAN": 57
+  },
+  "by_task": {
+    "Language_AI": 30,
+    "Language_Data": 20,
+    "Translation_Data": 13
+  },
+  "by_source_priority": {
+    "HELDOUT_HUMAN_P1": 2,
+    "RUN1_HUMAN_P1": 20,
+    "RUN1_HUMAN_P2": 7,
+    "HELDOUT_HUMAN_P3": 4,
+    "RUN1_HUMAN_P3": 30
+  },
+  "triage_not_adjudication": true,
+  "blind_review_seed": 20261110
+}

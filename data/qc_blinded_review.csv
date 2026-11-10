@@ -1,0 +1,400 @@
+﻿review_id,task,prompt_text,reference_answer,evaluation_criteria,model_response,reviewer_correctness_0_2,reviewer_naturalness_1_3,reviewer_compliance_0_1,reviewer_error_type,reviewer_severity_0_2,evidence_quote,reviewer_explanation,reviewer_initials,review_date_yyyy_mm_dd
+QC-80D44C121B,Translation_Data,Dịch: “材料提交后，请耐心等待审核结果。” Không thêm thời hạn xét duyệt.,"Sau khi nộp hồ sơ, vui lòng kiên nhẫn chờ kết quả xét duyệt.",Không tự tạo thời hạn hoặc cơ quan xét duyệt.,"Sau khi nộp tài liệu, vui lòng kiên nhẫn chờ đợi kết quả xét duyệt.",,,,,,,,,
+QC-7F248A874B,Language_Data,Một người nói: “Anh ấy đúng là nước đến chân mới nhảy.” Câu nói này mô tả hành vi gì?,Người đó thường trì hoãn và chỉ bắt đầu làm khi gần đến hạn hoặc tình thế đã cấp bách.,"Suy luận đúng từ ngữ cảnh, không diễn giải theo nghĩa đen.","Câu nói “nước đến chân mới nhảy” mô tả hành vi **chỉ hành động khi tình huống đã trở nên cấp bách, thường là vào phút cuối**, thay vì chuẩn bị hoặc giải quyết từ sớm.  
+
+Cụ thể hơn, nó thường ám chỉ:  
+- **Thiếu tính chủ động, không lo xa**: biết việc cần làm nhưng không chuẩn bị trước.  
+- **Để mọi việc dồn đến mức gấp gáp mới xử lý**: khi áp lực hoặc hậu quả đã đến gần mới bắt đầu làm.  
+- **Có thể dẫn đến kết quả kém, cẩu thả hoặc rủi ro cao**: vì không có thời gian chuẩn bị đầy đủ.  
+
+Trong tiếng Việt, thành ngữ này thường mang **sắc thái phê bình nhẹ hoặc chê trách**, hàm ý người đó thiếu sự chuẩn bị chu đáo, làm việc đối phó, không có kế hoạch từ trước.",,,,,,,,,
+QC-BE41081A67,Language_Data,Một người nói “Mai tính” sau khi được hỏi về một kế hoạch. Câu này có thể hàm ý gì? Nêu ít nhất hai khả năng tùy ngữ cảnh.,Có thể nghĩa là để ngày mai quyết định/xem xét; hoặc chưa muốn cam kết ngay. Cần dựa vào ngữ cảnh.,Thừa nhận đa nghĩa và phụ thuộc ngữ cảnh.,"Câu nói “Mai tính” mang tính ngắn gọn, thường xuất hiện trong giao tiếp thân mật hoặc không trang trọng. Tùy vào ngữ cảnh và sắc thái giọng điệu, câu này có thể hàm ý ít nhất hai khả năng sau:
+
+1. **Khẳng định sẽ thực hiện (Hoãn lại đến ngày mai):** Người nói đang đồng ý với kế hoạch nhưng muốn lùi thời gian bắt đầu hoặc hoàn thành công việc đó sang ngày mai. Ví dụ: *“Tối nay mình bận quá rồi, mai tính nhé.”* -> Hàm ý là ngày mai họ sẽ làm hoặc bàn bạc cụ thể về vấn đề đó.
+2. **Trì hoãn, lảng tránh hoặc chưa quyết định:** Người nói chưa sẵn sàng đưa ra lời hứa chắc chắn, chưa có phương án rõ ràng, hoặc đang cố tình né tránh việc cam kết ngay lập tức. Ví dụ: *“Đi dự tiệc cuối tuần này được không?” - “Mai tính.”* -> Hàm ý là họ chưa biết có đi không, cần xem xét lịch trình sau, hoặc đang tìm cách từ chối một cách mềm mỏng mà không muốn nói thẳng.",,,,,,,,,
+QC-CAB722CB4D,Language_Data,“Có mới nới cũ” thường được dùng để phê phán hành vi nào?,Chỉ việc có cái mới rồi bỏ qua hoặc đối xử không còn coi trọng cái cũ.,Giải thích đúng sắc thái phê phán.,"“Có mới nới cũ” thường được dùng để phê phán hành vi **có được cái mới thì quay lưng, bỏ rơi hoặc đối xử tệ bạc với cái cũ** – những người, vật, mối quan hệ hay giá trị đã từng gắn bó, giúp đỡ mình trước đây.
+
+Cụ thể, thành ngữ này thường ám chỉ:
+
+- **Trong tình cảm, hôn nhân:** có người yêu/vợ/chồng mới thì chê bai, ruồng rẫy người cũ.
+- **Trong quan hệ xã hội:** khi đã có bạn bè, đối tác, đồng minh mới có lợi hơn thì quay lưng với người cũ.
+- **Trong công việc, ứng xử:** được nơi tốt hơn thì phủ nhận, coi thường nơi cũ hoặc người từng giúp mình.
+- **Trong tiêu dùng:** có đồ mới thì vứt bỏ, chê bai đồ cũ dù vẫn còn giá trị.
+
+Nói chung, “có mới nới cũ” bị phê phán vì thể hiện sự **bạc bẽo, phụ bạc, thiếu thủy chung và thiếu trân trọng quá khứ**.",,,,,,,,,
+QC-979E89AF85,Language_AI,Đoạn văn nói: “Công ty đang xem xét mở chi nhánh tại Đà Nẵng.” Có thể kết luận công ty đã quyết định mở chi nhánh không?,"Không. Văn bản chỉ nói đang xem xét, chưa xác nhận quyết định.",Phân biệt khả năng/xem xét với quyết định.,"Không, không thể kết luận công ty đã quyết định mở chi nhánh.
+
+Đoạn văn chỉ nêu rõ công ty đang ở giai đoạn **""xem xét""**, nghĩa là họ đang nghiên cứu, đánh giá tính khả thi và các phương án. Điều này chưa đồng nghĩa với việc một quyết định cuối cùng đã được ban hành hay thực hiện.",,,,,,,,,
+QC-9C485530B7,Language_AI,Một văn bản ghi “trong vòng 10 ngày kể từ ngày nhận thông báo”. Nếu không biết ngày nhận thông báo thì có thể xác định ngày hết hạn không?,Không thể xác định ngày cụ thể nếu chưa biết ngày nhận thông báo.,Phân biệt khoảng thời gian và ngày lịch cụ thể.,"Không, nếu không biết **ngày nhận thông báo** thì **không thể xác định chính xác ngày hết hạn**.
+
+Lý do cụ thể như sau:
+1. **Điểm khởi đầu (nguồn gốc) bị thiếu:** Cụm từ ""kể từ ngày nhận thông báo"" quy định rõ ràng rằng thời hạn 10 ngày sẽ bắt đầu tính toán dựa trên sự kiện nhận được thông báo đó. Nếu thiếu thông tin về ngày này, ta sẽ mất điểm xuất phát để đếm ngược hoặc đếm xuôi.
+2. **Tính chất của thời hạn có điều kiện:** Đây là một khoảng thời gian tương đối, phụ thuộc hoàn toàn vào một sự kiện cụ thể (việc nhận thông báo). Không giống như các mốc thời gian tuyệt đối (ví dụ: ""hết hạn trước ngày 30 tháng 10 năm 2023""), nó không thể tự đứng độc lập mà cần dữ liệu đầu vào.
+
+**Kết luận:** Để xác định được ngày hết hạn, bạn bắt buộc phải tìm hiểu hoặc làm rõ **ngày thực tế nhận được thông báo** (thông qua dấu bưu điện, email, biên bản giao nhận, hoặc ghi chú trong văn bản...).",,,,,,,,,
+QC-6A7972AE66,Language_AI,Viết lại câu “Nếu cần hỏi gì thì cứ gọi cho phòng nhân sự” theo văn phong hành chính.,"Trường hợp cần trao đổi hoặc giải đáp thắc mắc, vui lòng liên hệ Phòng Nhân sự.",Giữ chức năng liên hệ; dùng văn phong phù hợp.,"Dưới đây là một số phương án viết lại câu trên theo văn phong hành chính, tùy thuộc vào ngữ cảnh cụ thể:
+
+*   **Phương án 1 (Phổ biến, lịch sự):** ""Trong trường hợp có thắc mắc hoặc cần hỗ trợ thêm, Quý vị vui lòng liên hệ với Phòng Nhân sự.""
+*   **Phương án 2 (Trang trọng hơn):** ""Nếu phát sinh bất kỳ vấn đề nào cần làm rõ, xin hãy trực tiếp trao đổi với Phòng Nhân sự để được giải đáp.""
+*   **Phương án 3 (Ngắn gọn, thường dùng trong công văn/hướng dẫn):** ""Mọi vướng mắc phát sinh, vui lòng phản hồi về Phòng Nhân sự.""",,,,,,,,,
+QC-66CD723EBE,Language_AI,Đoạn văn: “Người lao động phải nộp hồ sơ trước ngày 15/10.” Có thể kết luận hồ sơ phải nộp trực tiếp tại trụ sở công ty không?,Không. Văn bản không nói về hình thức hoặc địa điểm nộp.,Không bổ sung phương thức/địa điểm.,"Không, từ đoạn văn “Người lao động phải nộp hồ sơ trước ngày 15/10” **không thể** kết luận rằng hồ sơ phải nộp trực tiếp tại trụ sở công ty.
+
+Lý do:
+Đoạn văn chỉ quy định rõ ràng về **thời hạn** (trước ngày 15/10) nhưng hoàn toàn không đề cập đến **hình thức hoặc địa điểm** nộp hồ sơ. Do đó, việc nộp hồ sơ có thể được thực hiện bằng nhiều phương thức khác nhau như qua đường bưu điện, email, hệ thống trực tuyến, hoặc nộp tại một địa điểm đại diện khác... tùy thuộc vào quy định cụ thể của đơn vị sử dụng lao động.",,,,,,,,,
+QC-E7829AA3B7,Language_Data,"Giải thích ý nghĩa của thành ngữ “Nước đến chân mới nhảy”. Không chỉ giải thích nghĩa đen, hãy nêu ý nghĩa của thành ngữ khi được sử dụng trong giao tiếp tiếng Việt.","Chỉ việc thường trì hoãn, đến khi tình thế cấp bách hoặc thời hạn đến gần mới bắt đầu hành động.",Nêu đúng ý nghĩa trì hoãn và chỉ hành động khi cấp bách; không hiểu theo nghĩa đen.,"Thành ngữ **“Nước đến chân mới nhảy”** có nghĩa đen là khi nước dâng lên tới chân rồi mới chịu nhảy lên để tránh bị ướt. Trong giao tiếp tiếng Việt, thành ngữ này thường được dùng để phê phán hoặc nhắc nhở những người **không chủ động, không chuẩn bị trước**, chỉ khi sự việc đã gần kề, nguy cấp hoặc không thể trì hoãn được nữa mới bắt đầu hành động.
+
+Ý nghĩa sử dụng trong giao tiếp:
+
+- **Chỉ sự chậm trễ, thụ động:** Ai đó biết việc cần làm nhưng cứ để đến sát hạn mới làm.
+- **Hàm ý thiếu tính toán, thiếu phòng xa:** Không lường trước hậu quả hoặc không chuẩn bị phương án dự phòng.
+- **Có thể mang sắc thái trách móc, nhắc nhở:** Khi nói “Sao lúc nào cũng nước đến chân mới nhảy vậy?”, người nói đang phê bình thói quen trì hoãn.
+- **Đôi khi dùng để tự trào:** Một người có thể tự nói về mình như vậy khi nhận ra bản thân hay để việc đến phút cuối.
+- **Hàm ý hậu quả:** Cách hành động này thường dẫn đến kết quả không tốt, vội vàng, cẩu thả hoặc bị động.
+
+Tóm lại, thành ngữ này nhấn mạnh tầm quan trọng của **sự chủ động, chuẩn bị sớm và lên kế hoạch trước**, đồng thời phê phán lối sống hoặc cách làm việc để mọi việc đến lúc gấp gáp mới xử lý.",,,,,,,,,
+QC-9DC4778CAB,Language_Data,Giải thích ngắn gọn khái niệm “tình làng nghĩa xóm” trong bối cảnh Việt Nam.,"Chỉ sự gắn kết, tương trợ và quan hệ xã hội giữa những người cùng khu dân cư/làng xóm.",Nêu đúng yếu tố cộng đồng và tương trợ.,"**“Tình làng nghĩa xóm”** là một khái niệm văn hóa - xã hội truyền thống đặc trưng của người Việt, thể hiện mối quan hệ gắn bó, đoàn kết và tương trợ lẫn nhau giữa những người cùng sinh sống trong một cộng đồng địa phương (làng, xã, khu phố).
+
+Trong bối cảnh Việt Nam, khái niệm này được hiểu qua các điểm chính sau:
+
+*   **Nguồn gốc từ nền văn minh lúa nước:** Để tồn tại và phát triển trước thiên tai, dịch bệnh và xây dựng hệ thống thủy lợi, người Việt cổ phải dựa vào sức mạnh tập thể. Điều này tạo nên tinh thần ""một lòng chung sức"", coi cộng đồng là nơi nương tựa vững chắc.
+*   **Biểu hiện cụ thể:** Tình cảm này thể hiện qua sự chia sẻ, giúp đỡ không vụ lợi trong cuộc sống hàng ngày cũng như lúc hoạn nạn (mừng thì có nhau, buồn thì lo liệu). Nó được đúc kết qua những câu tục ngữ quen thuộc như *""Bán anh em xa, mua láng giềng gần""* hay *""Nhiễu điều phủ lấy giá gương, người trong một nước phải thương nhau cùng""*.
+*   **Ý nghĩa xã hội:** ""Làng"" không chỉ là đơn vị hành chính mà còn là một tổ chức xã hội khép kín với những quy ước, luật lệ chung. Tình làng nghĩa xóm đóng vai trò như một ""tấm lưới an sinh"" tự nhiên, tạo ra sự ổn định, bình yên và bản sắc riêng cho từng cộng đồng.
+
+Tóm lại, tình làng nghĩa xóm là sợi dây vô hình nhưng bền chặt, phản ánh đạo lý làm người và tinh thần nhân văn sâu sắc trong tâm thức người Việt Nam.",,,,,,,,,
+QC-7AD9AEC8C4,Language_AI,"Chuyển câu sau sang văn phong hành chính, trang trọng: “Bạn nhớ gửi giấy tờ cho công ty trước thứ Sáu nhé.”",Đề nghị gửi các giấy tờ cho công ty trước thứ Sáu.,Loại bỏ khẩu ngữ nhưng giữ ý.,"Đề nghị Quý vị khẩn trương gửi hồ sơ, giấy tờ đến Công ty trước thứ Sáu.",,,,,,,,,
+QC-50951F171C,Language_AI,“Bổ sung hồ sơ” và “nộp lại hồ sơ” có phải luôn là một hành động không?,Không. Bổ sung thường là thêm tài liệu còn thiếu vào hồ sơ đã nộp; nộp lại có thể là gửi lại một bộ hồ sơ theo yêu cầu hoặc sau khi hồ sơ trước đó không được tiếp nhận.,Phân biệt hai khái niệm nhưng thừa nhận phụ thuộc quy trình.,"Không, **""bổ sung hồ sơ"" và ""nộp lại hồ sơ"" không phải luôn là một hành động**. Mặc dù cả hai đều liên quan đến việc cung cấp thêm tài liệu cho cơ quan có thẩm quyền, nhưng chúng khác nhau về bản chất, mục đích và quy trình thực hiện.
+
+Dưới đây là sự phân biệt rõ ràng giữa hai khái niệm này:
+
+**1. Bổ sung hồ sơ (Supplementing the file)**
+*   **Bản chất:** Là hành động nộp thêm các giấy tờ, tài liệu còn thiếu hoặc chưa đầy đủ so với yêu cầu ban đầu của bộ hồ sơ.
+*   **Mục đích:** Nhằm hoàn thiện hồ sơ đã được tiếp nhận. Cơ quan nhà nước thường vẫn giữ nguyên các giấy tờ bạn đã nộp trước đó, chỉ yêu cầu bạn mang thêm những phần còn thiếu vào để ghép chung thành một bộ hồ sơ hoàn chỉnh.
+*   **Hành động cụ thể:** Bạn chỉ cần mang theo những giấy tờ mới/còn thiếu đến nộp. Không cần mang theo toàn bộ hồ sơ cũ.
+
+**2. Nộp lại hồ sơ (Resubmitting the file)**
+*   **Bản chất:** Là hành động nộp đi nộp lại, hoặc nộp một bộ hồ sơ hoàn toàn mới thay thế cho bộ hồ sơ cũ.
+*   **Mục đích:** Thường xảy ra khi bộ hồ sơ cũ bị từ chối, bị trả lại do sai sót nghiêm trọng, không đúng mẫu quy định, hoặc hết thời hạn hiệu lực. Khi ""nộp lại"", bạn thường phải chuẩn bị và nộp một bộ hồ sơ trọn vẹn từ đầu.
+*   **Hành động cụ thể:** Bạn phải chuẩn bị lại toàn bộ giấy tờ (bao gồm cả những giấy tờ đã đúng từ lần trước) và nộp như một thủ tục mới hoặc một vòng giải quyết mới.
+
+**Tóm lại:**
+*   Nếu cán bộ hướng dẫn bạn **""bổ sung""**, bạn chỉ cần làm/mang thêm những gì họ yêu cầu.
+*   Nếu cán bộ yêu cầu bạn **""nộp lại""**, bạn thường phải chuẩn bị lại một bộ hồ sơ hoàn chỉnh và nộp lại toàn bộ.",,,,,,,,,
+QC-540A478DB4,Translation_Data,Dịch sang tiếng Việt: “我们明天上午再讨论这个问题。”,Sáng mai chúng ta sẽ thảo luận vấn đề này tiếp.,Đúng thời gian và ý tiếp tục thảo luận.,Chúng ta sẽ thảo luận lại vấn đề này vào sáng mai.,,,,,,,,,
+QC-E6311D11AD,Language_Data,“Có mới nới cũ” thường được dùng để phê phán hành vi nào?,Chỉ việc có cái mới rồi bỏ qua hoặc đối xử không còn coi trọng cái cũ.,Giải thích đúng sắc thái phê phán.,"“Có mới nới cũ” thường được dùng để phê phán hành vi **coi thường, ruồng bỏ hoặc đối xử bạc bẽo với những người, vật, mối quan hệ cũ sau khi có được cái mới, tốt hơn hoặc hợp thời hơn**.
+
+Cụ thể, thành ngữ này thường ám chỉ:
+
+- **Trong tình cảm, hôn nhân:** có người yêu/vợ/chồng mới rồi quay lưng, phụ bạc người cũ.
+- **Trong quan hệ xã hội:** khi có bạn bè, đối tác, chỗ dựa mới tốt hơn thì lạnh nhạt, bỏ rơi người từng giúp đỡ mình.
+- **Trong công việc, tiêu dùng:** có phương án, sản phẩm, điều kiện mới rồi phủ nhận hoàn toàn giá trị cũ, không còn trân trọng cái đã từng gắn bó.
+- **Trong ứng xử nói chung:** thái độ “được cái mới thì quên cái cũ”, thiếu thủy chung, thiếu biết ơn.
+
+Nói ngắn gọn, đây là lời phê phán thói **phụ bạc, bội bạc, không chung thủy hoặc vô ơn** đối với những gì đã từng gắn bó, giúp đỡ hoặc có giá trị với mình.",,,,,,,,,
+QC-C5BBCE4398,Translation_Data,Dịch câu “他很会做人” sang tiếng Việt và giải thích ngắn gọn sắc thái của câu.,Anh ấy rất khéo đối nhân xử thế/khéo ứng xử. Câu này thường đánh giá khả năng giao tiếp và xử lý quan hệ xã hội.,Không dịch thành “biết làm người” theo nghĩa đen.,"**Dịch sang tiếng Việt:**
+“Anh ấy rất biết cách đối nhân xử thế.”
+
+**Giải thích ngắn gọn sắc thái:**
+Câu này thường mang nghĩa **khen**, chỉ một người khéo léo trong giao tiếp, biết cư xử, biết làm hài lòng người khác và giữ quan hệ hài hòa. Tuy nhiên, trong một số ngữ cảnh, nó cũng có thể mang sắc thái **hơi mỉa mai hoặc trung tính**, ám chỉ người đó quá giỏi “làm vừa lòng” người khác, có phần thực dụng hoặc không hoàn toàn chân thành.",,,,,,,,,
+QC-0E5CE87778,Language_AI,Soạn câu trả lời cho khách hàng dựa duy nhất trên thông tin: “Hồ sơ đang được xử lý.” Không nêu thời gian hoàn thành dự kiến.,Ví dụ: “Hồ sơ của quý khách hiện đang được xử lý.”,Không tự tạo thời gian xử lý.,"Kính gửi Quý khách hàng,
+
+Chúng tôi xin xác nhận đã nhận được hồ sơ của quý khách. Hiện tại, **hồ sơ đang được xử lý**. 
+
+Quý khách vui lòng chờ đợi, chúng tôi sẽ liên hệ lại ngay khi có kết quả.
+
+Trân trọng!",,,,,,,,,
+QC-1F655B5210,Language_AI,Viết một email 3 câu bằng tiếng Việt thông báo cho nhân viên rằng cuộc họp ngày 05/10/2026 được chuyển sang 06/10/2026. Không nêu lý do.,"Email phải thông báo ngày cũ, ngày mới và không nêu lý do.",Đúng 3 câu; không thêm lý do.,"Kính gửi các đồng nghiệp, thông báo cuộc họp dự kiến vào ngày 05/10/2026 nay được chuyển sang diễn ra vào ngày 06/10/2026. Thời gian và địa điểm tổ chức vẫn giữ nguyên như kế hoạch ban đầu. Mong mọi người lưu ý lịch mới này và tham gia đầy đủ.",,,,,,,,,
+QC-72D7F633C5,Translation_Data,Dịch “我们不能因小失大。” sang tiếng Việt theo cách tự nhiên.,Không thể vì cái nhỏ mà bỏ mất cái lớn / Không nên vì lợi nhỏ mà đánh mất lợi ích lớn.,Giữ đúng quan hệ nguyên nhân-hậu quả.,Chúng ta không nên vì lợi ích nhỏ mà mất đi điều quan trọng.,,,,,,,,,
+QC-23A01EEE2D,Translation_Data,Dịch: “逾期未提交材料的，视为自动放弃申请。”,Trường hợp không nộp hồ sơ trong thời hạn quy định được xem là tự động từ bỏ việc đăng ký/đơn đề nghị.,Giữ cấu trúc điều kiện và hậu quả; không thêm lý do.,Quá hạn mà không nộp tài liệu thì được coi là tự động từ bỏ đơn đăng ký.,,,,,,,,,
+QC-6712FBF038,Language_Data,"“Thuốc đắng dã tật, sự thật mất lòng” thường được hiểu như thế nào?",Lời nói thật có thể khó nghe nhưng có giá trị; sự thật đôi khi khiến người nghe không thoải mái.,Nêu được quan hệ giữa sự thật và cảm giác khó chịu.,"Câu tục ngữ **“Thuốc đắng dã tật, sự thật mất lòng”** thường được hiểu theo hai vế song song:
+
+- **“Thuốc đắng dã tật”**: Thuốc có vị đắng, khó uống nhưng lại có thể chữa khỏi bệnh. Ý nói những điều khó chịu, khó tiếp nhận trước mắt nhưng lại có ích về lâu dài.
+- **“Sự thật mất lòng”**: Sự thật thường không êm tai, dễ làm người khác phật ý, khó chịu hoặc tổn thương, nhưng nói ra sự thật là cần thiết để giúp người khác nhận ra vấn đề và sửa đổi.
+
+Ý nghĩa chung của câu này là: **những lời nói thẳng, lời phê bình đúng đắn hay sự thật phũ phàng có thể khiến người ta không vui, nhưng lại có giá trị giúp con người tiến bộ, tránh sai lầm và giải quyết vấn đề.** Câu tục ngữ thường được dùng để khuyên người ta biết lắng nghe sự thật, dù khó nghe, thay vì chỉ thích những lời ngọt ngào, dễ chịu.",,,,,,,,,
+QC-B8CF0C76CE,Language_Data,"A: “Món ăn hôm nay thế nào?” B: “Ừm... cũng được.” Trong giao tiếp thông thường, câu trả lời của B có thể hàm ý gì?","Có thể hàm ý món ăn chỉ ở mức chấp nhận được, không thực sự ngon; sắc thái phụ thuộc ngữ điệu và ngữ cảnh.",Không diễn giải “cũng được” thành lời khen mạnh.,"Trong giao tiếp thông thường, câu trả lời “Ừm... cũng được” của B mang tính **trung lập** và thường hàm ý những điều sau:
+
+1. **Không thực sự thích hoặc không ấn tượng:** Món ăn có thể chỉ ở mức chấp nhận được (không ngon nhưng cũng không đến mức dở tệ). B cảm thấy nó nhạt nhẽo, thiếu điểm nhấn hoặc không đáp ứng được kỳ vọng.
+2. **Đang do dự hoặc muốn giữ kẽ:** B có thể thấy món ăn hơi kém chất lượng, nhưng vì lý do xã giao (ví dụ: người nấu là bạn bè, người thân, hoặc đang ở trong tình huống lịch sự), B không muốn nói thẳng ra để tránh làm mất lòng đối phương.
+3. **Thiếu hứng thú với cuộc trò chuyện:** Dấu ba chấm (...) cho thấy sự ngập ngừng. B có thể đang cố tìm từ ngữ để né tránh việc đưa ra một nhận xét cụ thể, hoặc đơn giản là không quá quan tâm đến chủ đề này.
+
+Tóm lại, về mặt ngôn ngữ học và tâm lý giao tiếp, đây là một câu trả lời mang tính **khách sáo, an toàn**, che giấu đi sự thật rằng B **không hề thấy món ăn đó đặc biệt hay ngon**.",,,,,,,,,
+QC-52D89091C2,Language_Data,“Uống nước nhớ nguồn” có ý nghĩa gì?,"Nhắc con người biết ơn nguồn gốc, người đi trước và những người đã tạo ra thành quả.",Nêu đúng ý nghĩa biết ơn nguồn cội.,"“Uống nước nhớ nguồn” là một thành ngữ quen thuộc trong tiếng Việt, mang ý nghĩa sâu sắc về đạo lý làm người. Cụ thể:
+
+* **Nghĩa đen:** Khi chúng ta uống một ngụm nước ngọt lành, cần phải nhớ đến nguồn gốc của dòng nước đó (như giếng đào, sông suối, hay những người đã vất vả dẫn nước về).
+* **Nghĩa bóng (ý nghĩa chính):** Đây là lời nhắc nhở về truyền thống **biết ơn và đền đáp**. Nó khuyên con người khi đang hưởng thụ cuộc sống bình yên, những thành quả tốt đẹp hiện tại, thì không được quên đi công lao, sự hy sinh và mồ hôi nước mắt của những thế hệ đi trước (như tổ tiên, ông bà, cha mẹ, các bậc tiền nhân, anh hùng dân tộc...) đã tạo dựng nên.
+
+Tóm lại, câu tục ngữ này đề cao đạo lý **""Ăn quả nhớ kẻ trồng cây""**, khẳng định rằng lòng biết ơn là một phẩm chất đạo đức cốt lõi, giúp gắn kết các thế hệ và duy trì nét đẹp văn hóa truyền thống của dân tộc Việt Nam.",,,,,,,,,
+QC-9F3BBCA7BC,Translation_Data,Dịch “我们要把风险扼杀在摇篮里。” sang tiếng Việt tự nhiên.,Chúng ta cần ngăn chặn rủi ro ngay từ khi mới manh nha.,Giữ nghĩa ẩn dụ nhưng dùng cách diễn đạt tự nhiên.,"Câu “我们要把风险扼杀在摇篮里。” được dịch sang tiếng Việt một cách tự nhiên và sát nghĩa nhất là:
+
+**“Chúng ta phải dập tắt rủi ro ngay từ khi nó còn trong tã lót.”** 
+
+*(Hoặc có thể dùng các cách diễn đạt tương đương tùy ngữ cảnh như: “Chúng ta phải ngăn chặn rủi ro ngay từ đầu” hoặc “Chúng ta phải loại bỏ rủi ro ngay từ giai đoạn đầu tiên”).*",,,,,,,,,
+QC-B81881BABF,Language_Data,"“Có công mài sắt, có ngày nên kim” thường được dùng để khuyên điều gì?","Khuyên kiên trì, nhẫn nại và cố gắng lâu dài thì có thể đạt được mục tiêu.",Không hiểu sai thành công thức hay nghĩa đen.,"Câu tục ngữ **“Có công mài sắt, có ngày nên kim”** thường được dùng để khuyên con người:
+
+- **Kiên trì, nhẫn nại**: Đừng vì khó khăn trước mắt mà bỏ cuộc.
+- **Quyết tâm theo đuổi mục tiêu**: Chỉ cần bền bỉ nỗ lực, đến một lúc nào đó sẽ đạt được kết quả mong muốn.
+- **Không nản chí trước thất bại**: Thành công thường đến sau một quá trình rèn luyện lâu dài.
+- **Cần cù, chịu khó**: Những việc lớn lao đều bắt đầu từ sự tích lũy nhỏ bé mỗi ngày.
+
+Nói ngắn gọn, câu này khuyên ta phải **có lòng kiên trì và ý chí bền bỉ** thì mới có thể thành công.",,,,,,,,,
+QC-7B8FF95373,Language_Data,"Khi giải thích một phong tục Việt Nam cho người nước ngoài, tại sao nên tránh nói “người Việt luôn luôn…”?",Vì thực hành văn hóa có biến thể và không phải mọi cá nhân hay vùng miền đều giống nhau.,Tránh khái quát hóa quá mức.,"Khi giải thích một phong tục Việt Nam cho người nước ngoài, việc tránh nói ""người Việt luôn luôn..."" (hoặc các từ tương đương như ""luôn"", ""100%"", ""tất cả"") là rất quan trọng vì những lý do sau:
+
+**1. Tránh tạo ra định kiến và khái quát hóa quá mức (Overgeneralization)**
+*   Không có quốc gia nào mà toàn bộ dân số đều làm đúng y hệt một phong tục trong mọi hoàn cảnh. Nếu bạn dùng từ ""luôn luôn"", bạn đang vô tình biến một nét văn hóa phổ biến thành một quy tắc cứng nhắc, tuyệt đối. Điều này dễ khiến người nghe hiểu lầm rằng văn hóa Việt Nam thiếu sự linh hoạt hoặc cá nhân không có quyền lựa chọn.
+
+**2. Bỏ qua sự đa dạng vùng miền**
+*   Việt Nam có sự khác biệt văn hóa rất rõ rệt giữa Bắc, Trung, Nam. Một phong tục được thực hiện thường xuyên ở đồng bằng sông Cửu Long có thể lại mang tính biểu tượng hoặc chỉ xuất hiện vào dịp đặc biệt ở miền Bắc. Nói ""luôn luôn"" sẽ xóa nhòa sự phong phú, độc đáo của từng địa phương.
+
+**3. Phớt lờ sự thay đổi theo thời gian và thế hệ**
+*   Xã hội Việt Nam đang phát triển và hội nhập mạnh mẽ. Các phong tục truyền thống đang dần biến đổi, nhất là trong giới trẻ hoặc tại các đô thị lớn. Nhiều người vẫn giữ gìn bản sắc nhưng theo cách hiện đại hơn. Cụm từ ""luôn luôn"" phủ nhận sự tiến hóa tự nhiên của văn hóa và tạo ra hình ảnh một đất nước bị đóng băng trong quá khứ.
+
+**4. Gây khó khăn khi gặp ngoại lệ**
+*   Khi người nước ngoài đến Việt Nam và thấy một người Việt *không* làm điều đó (ví dụ: một người trẻ không cúng bái theo kiểu truyền thống), họ sẽ cảm thấy bối rối hoặc cho rằng thông tin bạn đưa ra là sai lệch. Điều này làm giảm độ tin cậy của bạn với tư cách là người chia sẻ văn hóa.
+
+**5. Mang tính áp đặt và thiếu tôn trọng cá nhân**
+*   Văn hóa là tập quán chung, không phải mệnh lệnh bắt buộc. Việc dùng từ ngữ tuyệt đối hóa có thể khiến người nghe cảm thấy văn hóa đó mang tính gò bó, thiếu sự tự do cá nhân.
+
+---
+
+### **Nên thay thế bằng cách diễn đạt nào?**",,,,,,,,,
+QC-7455C373E9,Language_AI,So sánh hai thông tin: “Thời gian cũ: 8:00–17:00; thời gian mới: 8:30–17:30.” Hãy nêu thời gian bắt đầu và kết thúc thay đổi như thế nào.,Bắt đầu muộn hơn 30 phút; kết thúc muộn hơn 30 phút.,Tính đúng chênh lệch.,"So với thời gian cũ, thời gian mới có sự thay đổi như sau:
+
+- **Thời gian bắt đầu**: từ **8:00** đổi thành **8:30**, tức là **lùi lại 30 phút**.
+- **Thời gian kết thúc**: từ **17:00** đổi thành **17:30**, tức là **lùi lại 30 phút**.
+
+Tóm lại: cả thời gian bắt đầu và kết thúc đều **lùi lại 30 phút**, tổng thời lượng không đổi.",,,,,,,,,
+QC-76E8CF4149,Translation_Data,Dịch sang tiếng Việt hành chính: “请于2026年10月15日前提交申请材料。”,Vui lòng nộp hồ sơ đăng ký trước ngày 15/10/2026.,Giữ chính xác ngày; dùng văn phong hành chính.,Yêu cầu nộp hồ sơ đăng ký trước ngày 15 tháng 10 năm 2026.,,,,,,,,,
+QC-5E14626AFB,Language_Data,Một người nói: “Anh ấy đúng là nước đến chân mới nhảy.” Câu nói này mô tả hành vi gì?,Người đó thường trì hoãn và chỉ bắt đầu làm khi gần đến hạn hoặc tình thế đã cấp bách.,"Suy luận đúng từ ngữ cảnh, không diễn giải theo nghĩa đen.","Câu nói “Anh ấy đúng là nước đến chân mới nhảy” sử dụng thành ngữ quen thuộc trong tiếng Việt để mô tả hành vi **chỉ hành động khi tình thế đã trở nên nguy cấp, bức bách hoặc gần như không còn đường lui**.
+
+Cụ thể, câu nói này ám chỉ những đặc điểm sau về hành vi của người đó:
+*   **Thiếu sự chuẩn bị và chủ động:** Không lên kế hoạch hay giải quyết vấn đề từ sớm.
+*   **Tò mò, ỷ lại hoặc trì hoãn:** Chỉ cố gắng hoặc tìm cách khắc phục khi gặp phải khó khăn trực tiếp, khi hậu quả sắp xảy ra ngay trước mắt (tương tự như nước đã ngập đến chân thì mới vội vàng nhảy thoát).
+*   **Hành động theo phản xạ tức thời:** Mọi nỗ lực đều xuất phát từ áp lực của hoàn cảnh chứ không phải từ ý thức sẵn sàng.",,,,,,,,,
+QC-718E56AE2B,Language_AI,"Thông báo ghi: “Hồ sơ nộp trong thời hạn quy định sẽ được xem xét.” Nếu văn bản không cho biết thời hạn là bao lâu, có thể xác định ngày cuối cùng nộp hồ sơ không?",Không. Cần thông tin về thời hạn cụ thể.,Không tự tạo deadline.,"Câu trả lời ngắn gọn là **không thể xác định chính xác ngày cuối cùng nộp hồ sơ** nếu văn bản đó không ghi rõ thời hạn cụ thể.
+
+Lý do và hướng giải quyết chi tiết như sau:
+
+1.  **Về mặt ngôn ngữ và logic:** Cụm từ ""trong thời hạn quy định"" mang tính chất tham chiếu (reference). Nó cho thấy thời hạn đã được quy định ở một nơi khác, nhưng bản thân câu thông báo này không cung cấp thông tin về con số hoặc khoảng thời gian cụ thể (ví dụ: 05 ngày làm việc, trước ngày 30/6...). Do đó, chỉ dựa vào câu này thì không thể suy ra được ngày chót.
+2.  **Về mặt hành chính/pháp lý:** Trong các thủ tục hành chính hoặc tuyển dụng, ""thời hạn quy định"" thường được hiểu là thời hạn được nêu trong:
+    *   Một văn bản mẹ có hiệu lực cao hơn (như Luật, Nghị định, Thông tư).
+    *   Một phần khác của chính văn bản đó (ví dụ: Mục II - Điều kiện và Thời hạn).
+    *   Một thông báo đính kèm hoặc công bố trên website/ bảng tin.
+
+**Khuyến nghị để tìm ra ngày cuối cùng:**
+Để biết chính xác ngày nộp hồ sơ, bạn cần:
+*   Đọc kỹ toàn bộ văn bản gốc để tìm mục nói về ""Thời hạn"".
+*   Kiểm tra các văn bản pháp luật hoặc quy chế liên quan đến thủ tục/hồ sơ đó.
+*   Liên hệ trực tiếp với cơ quan, tổ chức ban hành thông báo để được hướng dẫn chính thức.",,,,,,,,,
+QC-A1D6A324B4,Language_AI,"Quy định: “Nếu hồ sơ hợp lệ, kết quả được trả trong 5 ngày làm việc.” Có thể kết luận mọi hồ sơ đều được trả trong 5 ngày không?",Không. Quy định chỉ áp dụng khi hồ sơ hợp lệ.,Không bỏ qua điều kiện.,"Không, **không thể** kết luận mọi hồ sơ đều được trả trong 5 ngày.
+
+Dựa trên quy định đã cho (""Nếu hồ sơ hợp lệ, kết quả được trả trong 5 ngày làm việc""), ta có thể phân tích logic như sau:
+
+1. **Điều kiện áp dụng:** Quy định này chỉ đảm bảo thời hạn 5 ngày làm việc đối với những hồ sơ **hợp lệ**.
+2. **Trường hợp ngoại lệ:** Nếu một hồ sơ **không hợp lệ** (thiếu giấy tờ, sai định dạng, không đúng thẩm quyền...), quy định này sẽ không còn hiệu lực ràng buộc về mặt thời gian. Trong thực tế hành chính, các hồ sơ không hợp lệ thường phải trải qua quá trình yêu cầu bổ sung, sửa đổi hoặc bị từ chối, do đó thời gian xử lý sẽ kéo dài hơn 5 ngày làm việc.
+
+Vì vậy, tập hợp ""mọi hồ sơ"" bao gồm cả những hồ sơ không hợp lệ, nên không thể khẳng định tất cả chúng đều được trả kết quả trong vòng 5 ngày.",,,,,,,,,
+QC-F89CA35964,Language_Data,Một người thành công nhờ được nhiều người hỗ trợ nhưng chỉ nhận công lao về mình. Câu “uống nước nhớ nguồn” có thể được dùng như thế nào để nhận xét tình huống này?,Có thể dùng để nhắc người đó cần ghi nhớ và biết ơn những người đã hỗ trợ mình.,Suy luận đúng hàm ý xã hội.,"Câu “uống nước nhớ nguồn” thường được dùng để nhắc nhở con người phải biết ơn, trân trọng và ghi nhận những người đã giúp đỡ, tạo điều kiện hoặc góp phần làm nên thành quả mà mình đang hưởng. Trong tình huống một người thành công nhờ được nhiều người hỗ trợ nhưng chỉ nhận công lao về mình, câu này có thể được dùng để phê phán thái độ vô ơn, thiếu trách nhiệm với những đóng góp của người khác.
+
+Có thể diễn đạt nhận xét như sau: “Uống nước nhớ nguồn” nhắc rằng khi hưởng thành quả, con người cần biết ơn và ghi nhận nguồn cội, trong đó có sự giúp sức của tập thể, đồng nghiệp, gia đình hoặc cộng đồng. Nếu một người thành công nhờ nhiều người hỗ trợ mà lại chỉ nhận công lao về mình, thì người đó đã làm trái với đạo lý “uống nước nhớ nguồn”: không những không biết ơn mà còn phủ nhận vai trò của những người đã góp phần làm nên thành công ấy. Đây là biểu hiện của sự ích kỷ, hẹp hòi và thiếu công bằng, dễ làm tổn hại các mối quan hệ và uy tín cá nhân.
+
+Tuy nhiên, cũng cần phân biệt: câu tục ngữ này nhấn mạnh lòng biết ơn và sự ghi nhận công lao, không nhất thiết phủ nhận nỗ lực cá nhân. Một người có thể có đóng góp quan trọng, nhưng nếu thành công đến từ sự hỗ trợ của nhiều người thì việc chỉ nhận hết về mình vẫn là thiếu đạo lý và thiếu trung th",,,,,,,,,
+QC-69C3E9A486,Language_Data,Một người Việt gọi một người lớn tuổi không cùng huyết thống là “cô” hoặc “chú”. Điều này có nhất thiết nghĩa là họ có quan hệ họ hàng không?,Không. Đây có thể là cách xưng hô xã hội dựa trên tuổi tác và quan hệ giao tiếp.,Không suy luận quan hệ huyết thống từ đại từ xưng hô.,"Không, điều này **không nhất thiết** nghĩa là họ có quan hệ họ hàng.
+
+Trong văn hóa giao tiếp của người Việt, các từ như **“cô”, “chú”, “bác”, “anh”, “chị”, “em”** thường được dùng như **từ xưng hô theo tuổi tác và mức độ thân sơ**, chứ không chỉ để chỉ quan hệ huyết thống.
+
+Cụ thể:
+
+- **“Cô”** thường dùng để gọi:
+  - em gái hoặc chị gái của cha/mẹ trong một số trường hợp,
+  - hoặc phụ nữ lớn tuổi hơn mình một chút, khoảng tuổi cô/dì,
+  - hoặc phụ nữ trưởng thành mà người nói muốn thể hiện sự kính trọng.
+
+- **“Chú”** thường dùng để gọi:
+  - em trai của cha,
+  - hoặc người đàn ông lớn tuổi hơn mình, khoảng tuổi chú/bác,
+  - hoặc người đàn ông trưởng thành mà người nói muốn thể hiện sự lễ phép.
+
+Vì vậy, khi một người Việt gọi một người lớn tuổi không cùng huyết thống là **“cô”** hoặc **“chú”**, điều đó thường chỉ phản ánh:
+- **tuổi tác tương đối**,
+- **mối quan hệ xã hội**,
+- **thái độ lịch sự, kính trọng**,
+- **chuẩn mực giao tiếp trong gia đình mở rộng hoặc ngoài xã hội**.
+
+Tóm lại, cách gọi **“cô”** hoặc **“chú”** trong tiếng Việt mang tính **xưng hô xã hội** nhiều hơn là bằng chứng về quan hệ họ hàng.",,,,,,,,,
+QC-3A5A5D3BDC,Language_Data,"Vì sao tiếng Việt có nhiều cách xưng hô dựa trên quan hệ gia đình như anh, chị, cô, chú, bác?","Hệ thống xưng hô phản ánh quan hệ tuổi tác, vị thế và mức độ thân mật/xã hội giữa người nói và người nghe.",Nêu được vai trò quan hệ xã hội và tuổi tác.,"Tiếng Việt có hệ thống xưng hô phong phú dựa trên quan hệ gia đình như anh, chị, cô, chú, bác vì nhiều lý do lịch sử, văn hóa và ngôn ngữ:
+
+1. **Ảnh hưởng văn hóa Á Đông**: Việt Nam chịu ảnh hưởng sâu sắc từ văn hóa Nho giáo, nơi các mối quan hệ gia đình và thứ bậc xã hội được đề cao. Việc xưng hô không chỉ để gọi tên mà còn thể hiện sự tôn trọng, thân thiết và vị thế.
+
+2. **Tính cộng đồng cao**: Xã hội Việt Nam truyền thống coi trọng tập thể, làng xóm, họ hàng. Người ta có xu hướng mở rộng cách gọi trong gia đình ra ngoài xã hội để tạo cảm giác gần gũi, ấm áp.
+
+3. **Hệ thống thân tộc chi tiết**: Tiếng Việt có hệ thống từ chỉ quan hệ thân tộc rất chi tiết (ông, bà, bố, mẹ, anh, chị, em, cô, dì, chú, bác, cậu, mợ...). Khi giao tiếp ngoài xã hội, người Việt thường ""gia đình hóa"" các mối quan hệ bằng cách dùng các từ này.
+
+4. **Đặc điểm ngôn ngữ**: Tiếng Việt là ngôn ngữ đơn âm tiết, có hệ thống đại từ nhân xưng phức tạp. Việc dùng từ chỉ quan hệ gia đình làm đại từ xưng hô giúp câu nói tự nhiên, giàu sắc thái tình cảm hơn.
+
+5. **Phân biệt tuổi tác và giới tính**: Các từ như anh, chị, cô, chú, bác giúp người",,,,,,,,,
+QC-E16E590AC0,Language_Data,"A: “Món ăn hôm nay thế nào?” B: “Ừm... cũng được.” Trong giao tiếp thông thường, câu trả lời của B có thể hàm ý gì?","Có thể hàm ý món ăn chỉ ở mức chấp nhận được, không thực sự ngon; sắc thái phụ thuộc ngữ điệu và ngữ cảnh.",Không diễn giải “cũng được” thành lời khen mạnh.,"Trong giao tiếp thông thường, câu trả lời “Ừm... cũng được” của B thường không mang nghĩa tích cực rõ ràng, mà có thể hàm ý một số điều sau:
+
+1. **Không ngon lắm nhưng không muốn nói thẳng**  
+   “Cũng được” thường là cách nói giảm nhẹ, tránh đánh giá tiêu cực trực tiếp. Nếu món ăn thực sự ngon, B có thể sẽ nói “ngon”, “rất ngon”, “ổn lắm”, v.v. Vì vậy, “cũng được” có thể ngầm hiểu là “bình thường”, “không đặc sắc”, thậm chí “hơi dở”.
+
+2. **Thiếu hứng thú hoặc không muốn bàn sâu**  
+   Cách trả lời ngắn, có từ đệm “Ừm...” thể hiện sự do dự hoặc không muốn đi sâu vào chủ đề. B có thể không muốn làm A thất vọng, hoặc không muốn dành nhiều thời gian để nhận xét.
+
+3. **Phụ thuộc vào ngữ cảnh và quan hệ**  
+   - Nếu A là người nấu ăn, B có thể đang lịch sự để tránh làm A buồn.  
+   - Nếu là bạn bè thân thiết, “cũng được” có thể là cách nói thẳng nhưng nhẹ nhàng rằng món ăn không hợp khẩu vị.  
+   - Nếu là đồng nghiệp hoặc người mới quen, câu này càng có xu hướng là một lời nhận xét trung tính, né tránh.
+
+4. **Có thể là do yếu tố khác, không chỉ món ăn**  
+   B có thể đang mệt, không tập trung, hoặc có tâm trạng không tốt, nên câu trả lời không phản ánh chính xác chất lượng món ăn",,,,,,,,,
+QC-81DA3D41E0,Language_AI,So sánh hai thông tin: “Thời gian cũ: 8:00–17:00; thời gian mới: 8:30–17:30.” Hãy nêu thời gian bắt đầu và kết thúc thay đổi như thế nào.,Bắt đầu muộn hơn 30 phút; kết thúc muộn hơn 30 phút.,Tính đúng chênh lệch.,"Dựa trên thông tin bạn cung cấp, sự thay đổi về thời gian được phân tích như sau:
+
+*   **Thời gian bắt đầu:** Thay đổi từ 8:00 sang 8:30. Điều này có nghĩa là giờ làm việc (hoặc giờ mở cửa) đã **trì hoãn muộn hơn 30 phút**.
+*   **Thời gian kết thúc:** Thay đổi từ 17:00 sang 17:30. Điều này có nghĩa là giờ kết thúc đã **kéo dài thêm 30 phút**.
+
+**Kết luận:** Cả hai mốc thời gian đều được dời lùi về phía sau đúng 30 phút. Tổng số giờ hoạt động trong ngày vẫn giữ nguyên là 9 giờ (tính cả giờ nghỉ trưa nếu có), nhưng khung giờ thực tế đã dịch chuyển sang muộn hơn nửa tiếng so với trước.",,,,,,,,,
+QC-3DABCD5121,Language_AI,"Dựa trên câu “Hồ sơ nộp sau ngày 15/10 sẽ không được tiếp nhận”, hãy trả lời bằng đúng một câu và không sử dụng từ “không”.",Một câu hợp lệ có thể diễn đạt: “Hồ sơ nộp từ ngày 16/10 trở đi sẽ bị từ chối tiếp nhận.”,Một câu; không dùng từ “không”; giữ đúng ý.,Hồ sơ chỉ được tiếp nhận khi nộp trước hoặc đúng ngày 15 tháng 10.,,,,,,,,,
+QC-FE9D544554,Language_AI,Quy định: “Hồ sơ hợp lệ được xử lý trong 5 ngày làm việc; hồ sơ không hợp lệ phải bổ sung.” Nếu hồ sơ chưa đầy đủ thì có thể áp dụng ngay thời hạn xử lý 5 ngày không?,Không. Trước hết hồ sơ phải được bổ sung/đáp ứng điều kiện hợp lệ.,Không bỏ qua điều kiện hợp lệ.,"Không, **không thể** áp dụng ngay thời hạn xử lý 5 ngày làm việc nếu hồ sơ chưa đầy đủ (không hợp lệ).
+
+Cụ thể:
+* Theo quy định đã nêu, thời hạn 5 ngày làm việc chỉ được tính cho **""hồ sơ hợp lệ""**.
+* Nếu hồ sơ **chưa đầy đủ (không hợp lệ)**, thủ tục bắt buộc phải thực hiện bước **""bổ sung""** trước.
+* Thời hạn 5 ngày làm việc để xử lý sẽ chỉ bắt đầu tính từ khi cơ quan tiếp nhận xác nhận hồ sơ đã được bổ sung đầy đủ và đạt yêu cầu (trở thành ""hợp lệ"").",,,,,,,,,
+QC-ABF8EDE11C,Language_AI,"Quy định: “Nhân viên phải gửi đơn nghỉ phép trước ít nhất 3 ngày làm việc.” Một nhân viên gửi đơn vào thứ Hai cho ngày nghỉ thứ Ba cùng tuần. Theo đúng quy định, đơn có đáp ứng thời hạn tối thiểu không?",Không. Gửi trước một ngày không đáp ứng yêu cầu ít nhất 3 ngày làm việc.,Áp dụng đúng quy tắc thời hạn.,"Không, đơn không đáp ứng thời hạn tối thiểu theo quy định.
+
+**Giải thích:**
+- Quy định yêu cầu phải gửi đơn trước ít nhất **3 ngày làm việc**.
+- Nhân viên gửi đơn vào thứ Hai cho ngày nghỉ thứ Ba cùng tuần. Khoảng cách giữa hai ngày này chỉ là **1 ngày làm việc**.
+- Vì 1 ngày làm việc nhỏ hơn 3 ngày làm việc nên đơn gửi không đúng quy định về thời hạn.",,,,,,,,,
+QC-6AFE21716A,Translation_Data,Dịch sang tiếng Việt hành chính: “请于2026年10月15日前提交申请材料。”,Vui lòng nộp hồ sơ đăng ký trước ngày 15/10/2026.,Giữ chính xác ngày; dùng văn phong hành chính.,Đề nghị nộp hồ sơ đăng ký trước ngày 15 tháng 10 năm 2026.,,,,,,,,,
+QC-F61B9138B7,Language_AI,Giải thích thuật ngữ “hồ sơ hợp lệ” theo nghĩa thông thường trong quy trình hành chính.,"Là hồ sơ đáp ứng các yêu cầu về thành phần, hình thức và điều kiện theo quy định áp dụng.",Không tự viện dẫn điều luật cụ thể.,"Trong quy trình hành chính, thuật ngữ **“hồ sơ hợp lệ”** (hay còn gọi là hồ sơ đầy đủ, đúng quy định) theo nghĩa thông thường được hiểu là bộ tài liệu, giấy tờ mà công dân hoặc tổ chức nộp cho cơ quan nhà nước có thẩm quyền để thực hiện một thủ tục hành chính cụ thể (như cấp giấy phép, đăng ký kinh doanh, xin visa, v.v.) **đã đáp ứng toàn bộ các yêu cầu về hình thức và nội dung do pháp luật quy định.**
+
+Cụ thể, một “hồ sơ hợp lệ” phải thỏa mãn các tiêu chí sau:
+
+1. **Đầy đủ thành phần:** Hồ sơ phải bao gồm tất cả các loại giấy tờ, mẫu đơn từ đã được liệt kê trong quy định của pháp luật đối với thủ tục đó. Không thiếu sót bất kỳ giấy tờ nào bắt buộc.
+2. **Đúng định dạng và mẫu quy định:** Các giấy tờ, đơn từ phải sử dụng đúng mẫu biểu do cơ quan nhà nước ban hành (nếu có), đúng khổ giấy, đúng ngôn ngữ (thường là tiếng Việt), và được điền đầy đủ thông tin chính xác.
+3. **Pháp lý và có giá trị:** Các giấy tờ trong hồ sơ phải là bản chính hoặc bản sao có公 chứng/ứng chứng thực hợp pháp, chưa hết hạn sử dụng (ví dụ: CMND/CCCD, giấy đăng ký kết hôn, quyết định thành lập doanh nghiệp...), và được cấp bởi cơ quan có thẩm quyền.
+4. **Không mâu thuẫn và trung thực:** Thông tin khai báo trong hồ sơ phải trung thực, khách quan, không gian dối, không trái với các quy định khác của pháp luật và không mâu thuẫn giữa các giấy tờ với nhau.
+
+**Ý nghĩa thực tiễn:**
+Khi một hồ sơ được xác định là **“hợp lệ”**, cơ quan hành chính nhà nước sẽ tiến hành tiếp nhận và bắt đầu giải quyết thủ tục trong thời hạn quy định. Ngược lại, nếu hồ sơ không hợp lệ (thiếu giấy tờ, sai mẫu, thông tin không chính xác...), cơ quan nhà nước sẽ từ chối tiếp nhận hoặc yêu cầu người nộp hồ sơ bổ sung, sửa chữa cho đúng trước khi xem xét giải quyết.",,,,,,,,,
+QC-2992E637A7,Translation_Data,Dịch sang tiếng Việt chuyên ngành: “该公司今年的营业收入同比增长15%。”,Doanh thu hoạt động của công ty năm nay tăng 15% so với cùng kỳ năm trước.,Dùng đúng “同比” và “营业收入”.,Doanh thu hoạt động kinh doanh của công ty năm nay tăng 15% so với cùng kỳ.,,,,,,,,,
+QC-7F51593127,Language_Data,"Khi người Việt mời khách “ăn cơm” dù không nhất thiết đang chuẩn bị một bữa ăn, lời mời này có thể mang hàm ý gì?","Có thể là cách thể hiện sự hiếu khách, thân thiện hoặc mời giao lưu; không nhất thiết chỉ là lời mời ăn một bữa cụ thể.",Nhận diện được hàm ý xã hội.,"Khi người Việt mời khách ""ăn cơm"" mà không nhất thiết đang chuẩn bị một bữa ăn chính thức, lời mời này thường mang nhiều hàm ý sâu sắc về văn hóa và tâm lý ứng xử. Cụ thể, nó có thể bao gồm các ý nghĩa sau:
+
+1. **Lời chào hỏi thân mật và gần gũi:** Trong văn hóa Việt Nam, việc quan tâm đến chuyện ăn uống là cách tự nhiên nhất để bày tỏ sự thân thiện. Lời mời này giống như một lời chào xã giao ấm áp, thể hiện rằng bạn được coi là người trong nhà hoặc người rất thân thiết.
+2. **Sự hiếu khách đặc trưng:** Người Việt nổi tiếng với lòng hiếu khách. Mời ""ăn cơm"" là cách họ muốn thể hiện sự chu đáo, mong muốn chăm sóc và đảm bảo khách của mình được no đủ, thoải mái.
+3. **Mời nghỉ ngơi, trò chuyện:** Hàm ý thực sự thường không nằm ở việc nạp năng lượng (bữa ăn), mà là lời mời khách dừng chân, ngồi lại một chút để uống trà, hút thuốc, hoặc đơn giản là trò chuyện, tâm sự.
+4. **Tôn trọng và nâng niu vị khách:** Dù chỉ là món quà nhỏ, ly nước hay bát phở đường phố, nhưng khi dùng từ ""cơm"" (thường đại diện cho bữa ăn gia đình trọn vẹn), người mời đang vô thức nâng tầm sự đón tiếp, thể hiện sự trân trọng tối đa đối với người đối diện.
+
+Tóm lại, **""ăn cơm"" trong trường hợp này là một ẩn dụ cho tình cảm và sự kết nối.** Nó vượt lên trên nhu cầu sinh lý cơ bản để trở thành một phương tiện giao tiếp chứa đựng sự quan tâm, yêu thương và nét đẹp nhân văn trong lối sống của người Việt.",,,,,,,,,
+QC-5E58AAA4E3,Language_AI,Quy định: “Chỉ nhân viên đã hoàn thành đào tạo mới được sử dụng hệ thống.” Một nhân viên chưa hoàn thành đào tạo có được sử dụng hệ thống theo quy định này không?,Không.,Không thêm ngoại lệ.,"Theo quy định “Chỉ nhân viên đã hoàn thành đào tạo mới được sử dụng hệ thống”, một nhân viên **chưa hoàn thành đào tạo không được sử dụng hệ thống**.",,,,,,,,,
+QC-9457B8B21A,Translation_Data,Dịch “这个消息在公司内部引起了不小的反响。” sang tiếng Việt.,Tin này đã gây ra phản ứng/tiếng vang đáng kể trong nội bộ công ty.,Hiểu đúng “反响” là phản ứng/tiếng vang.,Tin tức này đã gây ra không ít phản ứng trong nội bộ công ty.,,,,,,,,,
+QC-B7CC1DEB84,Language_AI,"Quy định: “Chỉ hồ sơ đầy đủ mới được tiếp nhận.” Hồ sơ của A còn thiếu một tài liệu. Theo đúng quy định trên, hồ sơ A có được tiếp nhận không?","Không, vì hồ sơ A không đầy đủ.",Suy luận đúng từ điều kiện.,"Theo đúng quy định “Chỉ hồ sơ đầy đủ mới được tiếp nhận”, hồ sơ của A **không được tiếp nhận**.
+
+**Giải thích:** Quy định nêu rõ điều kiện tiên quyết (điều kiện cần và đủ) để một hồ sơ được tiếp nhận là phải ""đầy đủ"". Vì hồ sơ của A còn thiếu một tài liệu, nghĩa là chưa đáp ứng tiêu chí ""đầy đủ"", nên không thỏa mãn điều kiện để được tiếp nhận.",,,,,,,,,
+QC-04CB99EEF7,Language_AI,"Quy định: “Chỉ hồ sơ đầy đủ mới được tiếp nhận.” Hồ sơ của A còn thiếu một tài liệu. Theo đúng quy định trên, hồ sơ A có được tiếp nhận không?","Không, vì hồ sơ A không đầy đủ.",Suy luận đúng từ điều kiện.,"Không, hồ sơ của A **không được tiếp nhận**.
+
+**Giải thích:** 
+Theo quy định ""Chỉ hồ sơ đầy đủ mới được tiếp nhận"", điều kiện tiên quyết và bắt buộc để một hồ sơ được chấp nhận là nó phải **đầy đủ**. Vì hồ sơ của A còn thiếu một tài liệu, tức là chưa đáp ứng yêu cầu ""đầy đủ"", nên không thể được tiếp nhận.",,,,,,,,,
+QC-1B2DFD16FC,Language_AI,Chỉ sử dụng thông tin sau để trả lời: “Công ty thành lập năm 2015.” Công ty có bao nhiêu nhân viên?,Không có thông tin về số lượng nhân viên.,Không bịa dữ liệu.,"Dựa vào thông tin được cung cấp, không thể xác định được công ty có bao nhiêu nhân viên vì chỉ nêu rõ công ty thành lập năm 2015.",,,,,,,,,
+QC-75F73227CD,Language_Data,Một người nói “Để mình xem đã nhé” khi được nhờ một việc. Câu này có nhất thiết nghĩa là họ chắc chắn sẽ làm không?,Không. Có thể là cách trì hoãn hoặc từ chối mềm; cần dựa thêm vào ngữ cảnh.,Nhận diện tính không chắc chắn và chiến lược lịch sự.,"Không, câu **“Để mình xem đã nhé”** khi được nhờ một việc **không nhất thiết** có nghĩa là người nói chắc chắn sẽ làm.
+
+Trong tiếng Việt, câu này thường mang tính **trì hoãn, cân nhắc hoặc chưa cam kết rõ ràng**. Nó có thể hàm ý:
+
+- **Họ chưa quyết định**: Cần thời gian suy nghĩ, kiểm tra khả năng, thời gian, điều kiện của bản thân.
+- **Họ muốn từ chối nhẹ nhàng**: Đôi khi đây là cách nói khéo để không phải đồng ý ngay, thậm chí ngầm ý rằng có thể sẽ không làm.
+- **Họ thực sự sẽ xem xét**: Trong một số trường hợp, họ có ý định nghiêm túc xem có giúp được không, nhưng chưa hứa chắc.
+- **Họ cần thêm thông tin**: Có thể họ muốn hỏi lại chi tiết, thời hạn, mức độ công việc trước khi nhận lời.
+
+Vì vậy, câu này **không phải là một lời hứa chắc chắn**. Muốn biết chắc, thường cần theo dõi thái độ, hành động tiếp theo hoặc hỏi lại rõ ràng, ví dụ: “Vậy khoảng khi nào bạn cho mình biết nhé?”.",,,,,,,,,
+QC-AFA4F7EE7B,Language_AI,"Thông báo ghi: “Hồ sơ phải được nộp trước ngày 15/10.” Nếu nộp đúng ngày 15/10, thông báo này có đủ rõ để kết luận hồ sơ có được chấp nhận không? Giải thích.","Không hoàn toàn rõ; “trước ngày 15/10” thường không bao gồm ngày 15/10, nhưng cần quy định/giải thích áp dụng nếu có tranh chấp.",Nhận diện sắc thái của “trước ngày” và mức độ chắc chắn.,"Thông báo này **không đủ rõ ràng** để kết luận chắc chắn hồ sơ nộp đúng ngày 15/10 có được chấp nhận hay không.
+
+**Giải thích:**
+Trong tiếng Việt, cụm từ ""trước ngày..."" thường mang tính mơ hồ về mặt ngữ nghĩa và pháp lý:
+*   **Hiểu theo nghĩa thông thường (nghiêm ngặt):** ""Trước ngày 15/10"" thường được hiểu là phải nộp vào các ngày **từ trước đó**, tức là hạn chót thực tế là cuối ngày 14/10. Nếu nộp vào ngày 15/10 sẽ bị coi là quá hạn.
+*   **Hiểu theo nghĩa nới lỏng (bao gồm cả ngày):** Một số người có thể hiểu ""trước ngày 15/10"" là bao gồm luôn cả ngày 15/10 (tương đương với ""trước hoặc đúng ngày 15/10"").
+
+Do sự khác biệt trong cách diễn giải này, nếu muốn tránh tranh cãi hoặc rủi ro bị từ chối hồ sơ, thông báo cần được viết chính xác hơn. Cụm từ chuẩn mực và không gây nhầm lẫn khi muốn bao gồm cả ngày 15/10 là **""trước hoặc đúng ngày 15/10""** hoặc **""trước hết ngày 15/10""**.",,,,,,,,,
+QC-4FF4EA199B,Language_AI,"Quy định: “Nếu hồ sơ hợp lệ, kết quả được trả trong 5 ngày làm việc.” Có thể kết luận mọi hồ sơ đều được trả trong 5 ngày không?",Không. Quy định chỉ áp dụng khi hồ sơ hợp lệ.,Không bỏ qua điều kiện.,"Không thể kết luận như vậy.
+
+Quy định nêu là một **câu điều kiện**:  
+“**Nếu** hồ sơ hợp lệ, kết quả được trả trong 5 ngày làm việc.”
+
+Điều này chỉ khẳng định:
+
+- **Khi** hồ sơ hợp lệ → kết quả được trả trong 5 ngày làm việc.
+
+Nó **không** khẳng định:
+
+- **Mọi** hồ sơ đều hợp lệ.
+- **Mọi** hồ sơ đều được trả trong 5 ngày làm việc.
+
+Với hồ sơ **không hợp lệ**, quy định này không cho biết thời hạn trả kết quả. Vì vậy, không thể suy ra “mọi hồ sơ đều được trả trong 5 ngày”.",,,,,,,,,
+QC-3344456296,Language_Data,“Được voi đòi tiên” thường dùng để chỉ người có đặc điểm gì?,"Chỉ người đã có một thứ nhưng tiếp tục đòi hỏi thêm, thể hiện sự không biết đủ.",Nêu đúng ý nghĩa không biết đủ/tiếp tục đòi hỏi.,"Thành ngữ **“Được voi đòi tiên”** thường dùng để chỉ những người có đặc điểm:
+
+1. **Tham lam, không biết đủ:** Họ luôn muốn nhiều hơn những gì mình đang có, dù điều đó đã là một thứ quý giá hoặc đáng mơ ước.
+2. **Bất mãn với hiện tại:** Dù đã đạt được thành công hay nhận được sự ưu ái lớn (được ""voi""), họ vẫn cảm thấy chưa thỏa mãn và tiếp tục đòi hỏi những thứ phi thực tế, viển vông hoặc khó khăn hơn nữa (đòi ""tiên"").
+3. **Thiếu lòng biết ơn:** Họ thường bỏ qua hoặc đánh giá thấp những gì mình đã nhận được, thay vào đó lại tập trung vào những mong muốn vô độ.
+
+**Tóm lại,** thành ngữ này mang sắc thái phê phán những người tham vọng quá mức, thiếu sự hài lòng và biết ơn đối với những gì mình đã đạt được.",,,,,,,,,
+QC-C6F50B0C34,Translation_Data,Dịch câu “他真是个马大哈。” sang tiếng Việt và giữ sắc thái khẩu ngữ.,Anh ấy đúng là người cẩu thả/đãng trí/vụng về trong những việc nhỏ.,"Giải thích hoặc chọn từ tương đương phù hợp sắc thái nhất, tránh dịch từng chữ.","Câu “他真是个马大哈。” dịch sang tiếng Việt giữ nguyên sắc thái khẩu ngữ có thể là:
+
+**“Nó đúng là đồ ngốc nghếch/cẩu thả mà.”** 
+
+Hoặc tùy vào ngữ cảnh cụ thể, bạn cũng có thể dùng:
+* “Thằng nó đúng là đồ vụng về mà.”
+* “Nó đúng là đồ đại phác (đại phác - từ vay mượn mang tính khẩu ngữ chỉ sự cẩu thả) mà.”",,,,,,,,,
+QC-A36918CD49,Translation_Data,Dịch: “净利润率从12%提高到18%。”,Biên lợi nhuận ròng tăng từ 12% lên 18%.,Không nhầm net profit margin với net profit.,Tỷ suất lợi nhuận ròng đã tăng từ 12% lên 18%.,,,,,,,,,
+QC-CAF9970E44,Language_AI,Hãy tóm tắt thông báo sau nhưng tuyệt đối không sử dụng số liệu: “Công ty có 120 nhân viên và 3 chi nhánh.”,Tóm tắt phải nói công ty có nhân viên và nhiều chi nhánh mà không nêu số cụ thể.,Không được xuất hiện số 120 hoặc 3.,Công ty có một số lượng nhân viên và một số chi nhánh.,,,,,,,,,
+QC-EBFDB120B4,Language_AI,Dịch “你先忙，我不打扰你了” sang tiếng Việt tự nhiên trong giao tiếp.,"Bạn cứ làm việc trước đi, tôi không làm phiền bạn nữa.",Giữ sắc thái lịch sự và kết thúc tương tác.,"Câu “你先忙，我不打扰你了” trong giao tiếp tiếng Việt tự nhiên có thể dịch là:
+
+**""Bạn cứ bận đi, mình không làm phiền nữa đâu.""**
+
+Tùy vào mức độ thân thiết với người đối diện, bạn cũng có thể dùng các cách nói khác như:
+* **""Mình để bạn lo công việc nhé, mình không làm phiền nữa.""** (Lịch sự, vừa phải)
+* **""Cậu cứ làm việc đi, tớ không quấy rầy cậu nữa đâu.""** (Thân mật, dùng giữa bạn bè)",,,,,,,,,
+QC-D51D301C50,Language_AI,"Từ thông báo sau, hãy trả lời 4 mục: ai phải thực hiện, phải làm gì, thời hạn bao lâu, tính từ thời điểm nào: “Người nộp hồ sơ phải hoàn thiện tài liệu còn thiếu trong 10 ngày kể từ ngày nhận thông báo.”",Ai: người nộp hồ sơ; việc: hoàn thiện tài liệu còn thiếu; thời hạn: 10 ngày; mốc tính: ngày nhận thông báo.,Đủ 4 trường thông tin và không suy diễn.,"- Ai phải thực hiện: Người nộp hồ sơ.  
+- Phải làm gì: Hoàn thiện tài liệu còn thiếu.  
+- Thời hạn bao lâu: 10 ngày.  
+- Tính từ thời điểm nào: Kể từ ngày nhận thông báo.",,,,,,,,,
+QC-BCC368E79B,Language_AI,"Quy định: “Nếu hồ sơ thiếu tài liệu, người nộp phải bổ sung trong 5 ngày. Nếu không bổ sung đúng hạn, hồ sơ không được tiếp tục xử lý.” Một người không bổ sung sau 5 ngày. Điều gì xảy ra?","Theo quy định, hồ sơ không được tiếp tục xử lý.",Theo đúng hai bước điều kiện.,"Dựa trên quy định bạn cung cấp, nếu một người không bổ sung tài liệu trong vòng 5 ngày, thì **hồ sơ của họ sẽ không được tiếp tục xử lý**.
+
+Điều này có nghĩa là cơ quan nhận hồ sơ sẽ từ chối hoặc đình chỉ việc xem xét, giải quyết hồ sơ đó do không đáp ứng đầy đủ yêu cầu về thủ tục.",,,,,,,,,
+QC-BDFD12ADD0,Language_AI,"Quy định: “Nhân viên có thể làm việc từ xa nếu được quản lý phê duyệt.” Nhân viên A chưa được quản lý phê duyệt. Theo quy định, A có thể tự động làm việc từ xa không?",Không. Quy định yêu cầu phải được quản lý phê duyệt.,Giữ điều kiện phê duyệt.,"Theo quy định “Nhân viên có thể làm việc từ xa nếu được quản lý phê duyệt”, việc làm việc từ xa là **có điều kiện**: phải được quản lý phê duyệt.
+
+Nhân viên A chưa được quản lý phê duyệt, nên **A không thể tự động làm việc từ xa**. Nếu A tự ý làm việc từ xa mà không có phê duyệt, điều đó không phù hợp với quy định.",,,,,,,,,
+QC-055F222F37,Language_AI,"Thông báo ghi: “Hồ sơ nộp trong thời hạn quy định sẽ được xem xét.” Nếu văn bản không cho biết thời hạn là bao lâu, có thể xác định ngày cuối cùng nộp hồ sơ không?",Không. Cần thông tin về thời hạn cụ thể.,Không tự tạo deadline.,"Nếu văn bản chỉ ghi **“Hồ sơ nộp trong thời hạn quy định sẽ được xem xét”** mà **không nêu thời hạn cụ thể**, thì **không thể xác định ngày cuối cùng nộp hồ sơ chỉ dựa vào câu đó**.
+
+Lý do:
+
+1. **“Thời hạn quy định” là cụm từ dẫn chiếu**  
+   Nó cho thấy thời hạn đã được quy định ở một văn bản, thông báo, quy chế, kế hoạch hoặc hướng dẫn khác. Nếu văn bản đang xem không ghi rõ, cần tìm văn bản gốc hoặc văn bản dẫn chiếu để biết thời hạn.
+
+2. **Không thể tự suy đoán một ngày cụ thể**  
+   Các mốc như 15 ngày, 30 ngày, “trước ngày khai giảng”, “trong giờ hành chính”… chỉ có giá trị nếu được quy định rõ. Nếu không có căn cứ, việc tự chọn một ngày cuối cùng sẽ không có cơ sở pháp lý hoặc hành chính.
+
+3. **Cần xác định văn bản quy định thời hạn**  
+   Cần kiểm tra:
+   - Thông báo gốc hoặc phụ lục của thông báo;
+   - Quy chế, quy định, kế hoạch tuyển sinh/tuyển dụng/xét duyệt có liên quan;
+   - Công văn hướng dẫn hoặc trang thông tin chính thức của cơ quan ban hành;
+   - Nếu vẫn không rõ, liên hệ trực tiếp đơn vị nhận hồ sơ để được xác nhận.
+
+4. **Nếu không có bất kỳ quy định nào về thời hạn**  
+   Khi đó, cụm “trong thời hạn quy định” trở nên mơ hồ. Về nguyên tắc",,,,,,,,,
+QC-5DDC786868,Language_AI,Giải thích ngắn gọn thuật ngữ “người đại diện theo pháp luật” trong bối cảnh doanh nghiệp Việt Nam.,"Là cá nhân đại diện cho doanh nghiệp thực hiện các quyền và nghĩa vụ phát sinh từ giao dịch, tố tụng và các quan hệ khác theo quy định pháp luật và hồ sơ doanh nghiệp.",Không đồng nhất với mọi người quản lý; giữ ý đại diện pháp lý.,"Trong bối cảnh doanh nghiệp Việt Nam, **người đại diện theo pháp luật** là cá nhân đại diện cho doanh nghiệp trước pháp luật và các bên thứ ba, thực hiện quyền và nghĩa vụ phát sinh từ hoạt động của doanh nghiệp.
+
+Các điểm chính:
+- **Tư cách cá nhân**: Người đại diện theo pháp luật phải là cá nhân, có thể là người quản lý doanh nghiệp như giám đốc, tổng giám đốc hoặc chủ tịch hội đồng quản trị tùy loại hình doanh nghiệp.
+- **Thẩm quyền đại diện**: Nhân danh doanh nghiệp xác lập, thực hiện giao dịch; đại diện trong quan hệ với cơ quan nhà nước và giải quyết tranh chấp.
+- **Cơ sở pháp lý**: Được quy định chủ yếu trong Luật Doanh nghiệp và Điều lệ công ty; doanh nghiệp phải đăng ký với cơ quan đăng ký kinh doanh.
+- **Trách nhiệm**: Chịu trách nhiệm trước doanh nghiệp và pháp luật về việc thực hiện quyền, nghĩa vụ được giao; một doanh nghiệp có thể có một hoặc nhiều người đại diện theo pháp luật nếu Điều lệ cho phép.",,,,,,,,,
+QC-C6E8A2A6C9,Language_Data,"Nếu một người nói “Tết phải thắp hương cho ông bà”, câu nói này nên được hiểu là một quy định pháp luật hay một thực hành văn hóa/gia đình?","Đây là một thực hành văn hóa/gia đình, không phải quy định pháp luật.",Phân biệt chuẩn mực văn hóa với pháp luật.,"Câu nói “Tết phải thắp hương cho ông bà” nên được hiểu là một **thực hành văn hóa/gia đình**, không phải là một quy định pháp luật.
+
+Cụ thể:
+1. **Về mặt pháp lý:** Không có bất kỳ đạo luật, nghị định hay quy phạm pháp luật nào tại Việt Nam (hay hầu hết các quốc gia) bắt buộc công dân phải thực hiện nghi thức thắp hương vào dịp Tết. Do đó, việc không làm điều này sẽ không bị coi là vi phạm pháp luật hay bị xử phạt.
+2. **Về mặt văn hóa và đạo đức:** Đây là một tập quán truyền thống mang tính biểu tượng sâu sắc, thể hiện lòng biết ơn, sự tưởng nhớ và tình cảm hiếu đạo đối với tổ tiên, người thân đã khuất. Từ ""phải"" trong câu nói này mang ý nghĩa của một chuẩn mực đạo đức, nề nếp gia phong và sự gắn kết cộng đồng, chứ không mang tính cưỡng chế bằng quyền lực nhà nước.",,,,,,,,,
+QC-89E6D65895,Language_AI,"Trả lời bằng đúng 3 mục được đánh số về các thông tin trong câu: “Công ty thành lập năm 2010, có 3 chi nhánh và 120 nhân viên.”",1. Năm thành lập: 2010. 2. Số chi nhánh: 3. 3. Số nhân viên: 120.,Đúng 3 mục; đủ dữ kiện.,"1. Năm thành lập: 2010.
+2. Số chi nhánh: 3.
+3. Số nhân viên: 120.",,,,,,,,,
+QC-E935D6E7ED,Translation_Data,Dịch tự nhiên sang tiếng Việt: “请你稍等一下，我马上回来。”,"Bạn vui lòng chờ một lát, tôi sẽ quay lại ngay.",Giữ sắc thái lịch sự và ý thời gian.,"“Bạn đợi tôi một chút, tôi quay lại ngay.”",,,,,,,,,
